@@ -18,6 +18,7 @@ Open `index.html` in a browser, or serve the repo with GitHub Pages. The page is
 | `data/places.json` | Hospital coordinates (from OpenStreetMap) and each site's map pins, with the rotations done at each pin |
 | `data/images/` | Site photos |
 | `data/geo/` | State outlines for the maps (US Census-derived GeoJSON) |
+| `data/tracks.json` | Draft 2027–28 track schedules, one row of 12 blocks per track, grouped by site. Regenerate from the PDF with `python tools/parse_tracks.py "Draft 27-28 Track Schedule.pdf"` (needs pymupdf) |
 
 Then rebuild:
 

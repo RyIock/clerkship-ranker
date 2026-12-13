@@ -137,6 +137,51 @@ ol.pins li.hl{color:var(--ink);font-weight:600}
 @keyframes flash{0%{box-shadow:0 0 0 6px var(--red)}100%{box-shadow:0 0 0 0 rgba(228,0,43,0)}}
 .picked{margin:-8px 0 14px;font-weight:700;font-size:16px}
 .picked b{color:var(--redink);margin-right:4px}
+/* track schedule pop-out */
+.trkbtn{display:flex;width:100%;justify-content:space-between;align-items:center;gap:10px;min-height:48px;margin:14px 0 4px;padding:8px 14px;border:2px solid var(--ink);background:var(--bg);font-weight:700;font-stretch:112%;text-align:left}
+.trkbtn:hover{background:var(--ink);color:var(--bg)}
+.trkbtn small{font-weight:500;font-stretch:100%;font-size:14px;opacity:.75}
+#trk{width:min(1200px,calc(100vw - 16px));max-width:none;max-height:calc(100dvh - 16px);padding:0;border:2px solid var(--ink);background:var(--bg);color:var(--ink)}
+#trk::backdrop{background:rgba(0,0,0,.55)}
+#trk[open]{display:flex;flex-direction:column}
+.trkhead{display:flex;justify-content:space-between;align-items:start;gap:12px;padding:16px clamp(14px,2.5vw,24px) 12px;border-bottom:2px solid var(--ink)}
+.trkhead h2{margin:0;font-stretch:112%;font-weight:800;font-size:clamp(20px,2.6vw,28px);line-height:1.15}
+.trkhead p{margin:4px 0 0;color:var(--grey);font-size:14px}
+.trkx{flex:none;width:44px;height:44px;border:2px solid var(--ink);background:var(--bg);font-size:22px;line-height:1}
+.trkbody{overflow:auto;padding:14px clamp(14px,2.5vw,24px) 20px}
+.draft{background:var(--soft);border-left:5px solid var(--red);padding:8px 12px;font-size:14px;margin:0 0 14px}
+.trkfilter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.trkfilter button{min-height:38px;padding:0 12px;border:2px solid var(--ink);background:var(--bg);font-weight:700;font-size:14px}
+.trkfilter button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.where{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 14px;font-size:14px;margin:0 0 16px;align-items:baseline}
+.where dt{font-weight:800}
+.where dd{margin:0}
+.where dd span{white-space:nowrap}
+.where dd span+span::before{content:"·";margin:0 7px;color:var(--grey)}
+.tscroll{overflow:auto;border:1px solid var(--line);max-height:min(64vh,640px)}
+table.tt{border-collapse:separate;border-spacing:0;font-size:12.5px;line-height:1.25}
+.tt th,.tt td{padding:5px 7px;border-right:1px solid var(--bg);border-bottom:1px solid var(--bg);white-space:nowrap}
+.tt thead th{position:sticky;top:0;z-index:2;background:var(--ink);color:var(--bg);font-weight:700;text-align:left}
+.tt thead th small{display:block;font-weight:500;opacity:.8}
+.tt th[scope=row]{position:sticky;left:0;z-index:1;background:var(--bg);text-align:right;color:var(--grey);font-weight:600;border-right:2px solid var(--ink)}
+.tt thead th:first-child{left:0;z-index:3}
+.tt .brk{padding:0;width:12px;min-width:12px;background:repeating-linear-gradient(135deg,var(--line) 0 3px,transparent 3px 6px)}
+.tt thead .brk{background:var(--grey)}
+.tt tr.sub th{position:sticky;left:0;text-align:left;background:var(--soft);color:var(--ink);font-weight:800;padding:8px 10px;border-right:0}
+.tt td b{font-weight:700}
+.tt td i{font-style:normal;opacity:.8}
+.c-FM{background:color-mix(in srgb,#2e9e44 26%,var(--bg))}
+.c-IM{background:color-mix(in srgb,#d4148c 22%,var(--bg))}
+.c-Surg{background:color-mix(in srgb,#f08c00 28%,var(--bg))}
+.c-OB{background:color-mix(in srgb,#6a4c93 26%,var(--bg))}
+.c-Peds{background:color-mix(in srgb,#1f78b4 24%,var(--bg))}
+.c-Psych{background:color-mix(in srgb,#00a6a6 26%,var(--bg))}
+.c-Geri{background:color-mix(in srgb,#b5651d 24%,var(--bg))}
+.c-OMM{background:color-mix(in srgb,#8a8a8a 24%,var(--bg))}
+.c-El{background:var(--bg);outline:1px dashed var(--grey);outline-offset:-3px}
+.tt td.away{box-shadow:inset 0 -3px 0 var(--red)}
+.abbr{font-size:13px;color:var(--grey);margin:12px 0 0}
+.abbr b{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
@@ -177,6 +222,8 @@ ol.pins li.hl{color:var(--ink);font-weight:600}
   </section>
 </main>
 
+<dialog id="trk" aria-labelledby="trk-title"><div class="trkhead"><div><h2 id="trk-title"></h2><p id="trk-sub"></p></div><button type="button" class="trkx" data-close aria-label="Close">×</button></div><div class="trkbody" id="trk-body"></div></dialog>
+
 <footer><div class="wrap">
   How it works: each new site is compared against the middle of your current list, then the middle of the half it falls into, until its place is found (binary insertion sort). For 15 sites that is at most 45 picks, instead of 105 if you compared every pair.
   Site details come from the Rowan-Virtua SOM Class of 2029 Hospital Request Process Prezi (Dec 2026); confirm anything important with Clinical Education.
@@ -187,6 +234,7 @@ ol.pins li.hl{color:var(--ink);font-weight:600}
 {
 const SITES = /*SITES*/[];
 const GEO = /*GEO*/{};
+const TRACKS = /*TRACKS*/{};
 const CLERK = ["FM","IM","Surg","OB/GYN","Peds","Psych","Geri","CSL","OMM/Rehab"];
 const SHORT = {Y:"On site",P:"Partly",O:"Other site",R:"At Rowan",V:"By track"};
 const byId = Object.fromEntries(SITES.map(s => [s.id, s]));
@@ -308,6 +356,7 @@ function card(s, opts={}){
       <div class="tags">${s.highlights.map(h=>`<span>${esc(h)}</span>`).join("")}</div>
       <div class="strip" aria-label="Where each core clerkship happens">${strip}</div>
       ${mapBlock(s)}
+      ${trackBtn(s)}
       <details ${opts.open?"open":""}><summary>Rotations &amp; electives</summary>
         <p><span class="k">On site:</span> ${esc(s.rotations)}</p>
         ${s.rotation_notes.length?`<ul>${s.rotation_notes.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
@@ -329,6 +378,74 @@ function card(s, opts={}){
     ${opts.pick?`<div class="pick"><button type="button" data-pick="${opts.pick}">${opts.pickLabel}</button></div>`:""}
   </article>`;
 }
+
+/* ---------- draft track schedule pop-out ---------- */
+const TGROUP = id => id.startsWith("atlantic-") ? "atlantic" : id;
+const ABBR = {
+  "RM":"Rowan Medicine (Stratford)", "RM/Cap":"Rowan Medicine or Capital Health", "JH":"Jefferson Health NJ",
+  "SJ FMC":"Southern Jersey Family Medical Center", "Ancora":"Ancora Psychiatric Hospital (Hammonton)",
+  "Greystone":"Greystone Park Psychiatric Hospital", "TPH":"Trenton Psychiatric Hospital",
+  "PCOM":"Philadelphia College of Osteopathic Medicine", "VAMC":"VA Medical Center (Wilmington, DE)",
+  "Christiana":"ChristianaCare (Newark, DE)", "St. Francis":"Trinity St. Francis (Trenton)",
+  "St. Mary":"Trinity St. Mary (Langhorne, PA)", "Nazareth":"Trinity Nazareth (Philadelphia)",
+  "S. Ocean":"Southern Ocean Medical Center", "Englewood":"Englewood Hospital"
+};
+const HOME = {rowanvirtua:["Virtua","RM"], holyname:["Holy Name"], atlanticare:["AtlantiCare"], hudson:["Hudson"], capital:["Capital Health"],
+  inspira:["Inspira"], atlantic:["Atlantic"], ocean:["Ocean"], southernocean:["S. Ocean"], tidal:["Tidal"], delaware:["Christiana","VAMC"],
+  trinitynorth:["Nazareth","St. Mary"], trinitysouth:["St. Francis","St. Mary"]};
+function tcell(t){
+  const v = TRACKS.strings[t];
+  if(v==="*Elective") return {k:"El", c:"Elective", at:""};
+  if(v==="Surg/CSL") return {k:"Surg", c:"Surg/CSL", at:""};
+  if(v.startsWith("OMM/")) return {k:"OMM", c:v, at:""};
+  const [c, at] = v.split(" - ");
+  const k = {FM:"FM",IM:"IM",Surgery:"Surg","OB/GYN":"OB",Pediatrics:"Peds",Psychiatry:"Psych",Geriatrics:"Geri"}[c] || "OMM";
+  const short = {Surgery:"Surg",Pediatrics:"Peds",Psychiatry:"Psych",Geriatrics:"Geri"}[c] || c;
+  return {k, c:short, at:at||""};
+}
+function trackBtn(s){
+  const g = TRACKS.groups?.[TGROUP(s.id)]; if(!g) return "";
+  return `<button type="button" class="trkbtn" data-tracks="${esc(s.id)}"><span>Draft track schedules <small>${g.t.length} tracks · 2027–28</small></span><span aria-hidden="true">↗</span></button>`;
+}
+function openTracks(id, filter="all"){
+  const s = byId[id], gk = TGROUP(id), g = TRACKS.groups[gk]; if(!g) return;
+  const home = HOME[gk]||[];
+  const hasTravel = g.t.some(t=>t[0]);
+  let list = g.t.map((t,i)=>({n:i+1, travel:!!t[0], b:t[1]}));
+  if(filter==="local") list = list.filter(t=>!t.travel); else if(filter==="travel") list = list.filter(t=>t.travel);
+  // where each clerkship happens, counted by track
+  const order = ["FM","IM","Surg","OB/GYN","Peds","Psych","Geri"], where = {};
+  for(const t of list){ const seen = new Set();
+    for(const x of t.b){ const c = tcell(x); if(!c.at || !order.includes(c.c)) continue;
+      const key = c.c+"|"+c.at; if(seen.has(key)) continue; seen.add(key);
+      (where[c.c] ??= {})[c.at] = (where[c.c][c.at]||0)+1; } }
+  const used = new Set();
+  const whereHtml = order.filter(c=>where[c]).map(c=>`<dt>${c}</dt><dd>${Object.entries(where[c]).sort((a,b)=>b[1]-a[1]).map(([at,n])=>{used.add(at); return `<span>${esc(at)} <b>${n}</b></span>`;}).join("")}</dd>`).join("");
+  const B = TRACKS.blocks;
+  const head = `<tr><th scope="col">Track</th>${B.map((d,i)=>`<th scope="col">Block ${i+1}<small>${esc(d)}</small></th>${i===1||i===7?`<th class="brk" title="${esc(i===1?TRACKS.breaks[0]:TRACKS.breaks[1])}" aria-label="${esc(i===1?TRACKS.breaks[0]:TRACKS.breaks[1])}"></th>`:""}`).join("")}</tr>`;
+  const row = t => `<tr><th scope="row">${t.n}</th>${t.b.map((x,i)=>{ const c=tcell(x); if(c.at) used.add(c.at);
+      const away = c.at && home.length && !home.includes(c.at);
+      return `<td class="c-${c.k}${away?" away":""}"><b>${esc(c.c)}</b>${c.at?` <i>${esc(c.at)}</i>`:""}</td>${i===1||i===7?`<td class="brk"></td>`:""}`; }).join("")}</tr>`;
+  const cols = B.length+3;
+  let bodyRows;
+  if(filter==="all" && hasTravel){
+    const loc = list.filter(t=>!t.travel), tr = list.filter(t=>t.travel);
+    bodyRows = `<tr class="sub"><th colspan="${cols}">South Jersey only (${loc.length})</th></tr>${loc.map(row).join("")}<tr class="sub"><th colspan="${cols}">With travel (${tr.length})</th></tr>${tr.map(row).join("")}`;
+  } else bodyRows = list.map(row).join("");
+  const abbr = Object.entries(ABBR).filter(([k])=>used.has(k)).map(([k,v])=>`<b>${esc(k)}</b> ${esc(v)}`).join(" · ");
+  $("trk-title").textContent = `${s.name}: draft track schedules`;
+  $("trk-sub").textContent = `${list.length} of ${g.t.length} tracks · May 2027 – April 2028 · twelve 4-week blocks`;
+  $("trk-body").innerHTML = `
+    <p class="draft"><b>Draft.</b> ${esc(TRACK_NOTE)}${gk==="atlantic"?" This schedule lists Atlantic Health tracks as “Atlantic” without naming the campus, so the same 26 tracks are shown for Newton, Chilton and CentraState.":""}</p>
+    ${hasTravel?`<div class="trkfilter" role="group" aria-label="Filter tracks">${[["all","All"],["local","South Jersey only"],["travel","With travel"]].map(([k,l])=>`<button type="button" data-tfilter="${k}" data-tsite="${esc(id)}" aria-pressed="${filter===k}">${l}</button>`).join("")}</div>`:""}
+    <p class="k">Where each clerkship happens (number of tracks)</p>
+    <dl class="where">${whereHtml}</dl>
+    <div class="tscroll"><table class="tt"><thead>${head}</thead><tbody>${bodyRows}</tbody></table></div>
+    <p class="abbr">Striped columns: ${esc(TRACKS.breaks[0])} and ${esc(TRACKS.breaks[1])}. ${home.length?"A red underline marks a block away from this site's own hospitals. ":""}Surg/CSL follows the surgery block.${abbr?"<br>"+abbr:""}</p>`;
+  const d = $("trk"); if(!d.open) d.showModal();
+  $("trk-body").scrollTop = 0;
+}
+const TRACK_NOTE = "This is an example of what the final schedule will look like. It is likely very close, but minor changes may be made. Tracks are assigned in March.";
 
 function mapBlock(s){
   const P = s.pins||[]; if(!P.length) return "";
@@ -457,6 +574,9 @@ document.addEventListener("scroll", e => {
 
 document.addEventListener("click", e => {
   const cl = e.target.closest(".cl[data-c]"); if(cl){ toggleSel(cl); return; }
+  const tb = e.target.closest("[data-tracks]"); if(tb){ openTracks(tb.dataset.tracks); return; }
+  const tf = e.target.closest("[data-tfilter]"); if(tf){ openTracks(tf.dataset.tsite, tf.dataset.tfilter); return; }
+  if(e.target.closest("[data-close]") || e.target.id==="trk"){ $("trk").close(); return; }
   const go = e.target.closest("[data-go]"); if(go){ goCard(+go.dataset.go); return; }
   const p = e.target.closest("[data-pick]"); if(p){ pick(p.dataset.pick==="a"); return; }
   const m = e.target.closest("[data-mv]"); if(m){ move(m.dataset.id, +m.dataset.mv); return; }
@@ -480,7 +600,7 @@ $("restart").addEventListener("click", e => {
   S = fresh(); advance(); lastPick = null; saveRank(); $("duelbox").dataset.pair=""; render();
 });
 document.addEventListener("keydown", e => {
-  if(view()!=="compare" || /TEXTAREA|INPUT/.test(document.activeElement?.tagName)) return;
+  if(view()!=="compare" || $("trk").open || /TEXTAREA|INPUT/.test(document.activeElement?.tagName)) return;
   if(e.key==="ArrowLeft") pick(true); else if(e.key==="ArrowRight") pick(false); else if(e.key==="u"||e.key==="U") undo();
 });
 addEventListener("hashchange", () => { $("duelbox").dataset.pair=""; render(); });

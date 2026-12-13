@@ -1,0 +1,5031 @@
+{
+ "source": "Draft 27-28 Track Schedule (Rowan-Virtua SOM, DRAFT)",
+ "blocks": [
+  "5/3–5/30",
+  "5/31–6/27",
+  "7/5–8/1",
+  "8/2–8/29",
+  "8/30–9/26",
+  "9/27–10/24",
+  "10/25–11/21",
+  "11/22–12/19",
+  "1/3–1/30",
+  "1/31–2/27",
+  "2/28–3/26",
+  "3/27–4/23"
+ ],
+ "breaks": {
+  "after_block_2": "HSS2 · 6/28–7/4/27",
+  "after_block_8": "Vacation · 12/20/27–1/2/28"
+ },
+ "groups": {
+  "rowanvirtua": {
+   "label": "Rowan Virtua (100)",
+   "seats": 100,
+   "tracks": [
+    {
+     "travel": false,
+     "b": [
+      "IM - Virtua",
+      "IM - Virtua",
+      "*Elective",
+      "OB/GYN - Virtua",
+      "Psychiatry - Ancora",
+      "OMM/Pain",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Pediatrics - Virtua",
+      "Geriatrics - RM",
+      "FM - RM",
+      "FM - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Virtua",
+      "IM - Virtua",
+      "*Elective",
+      "OB/GYN - Virtua",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Pediatrics - Virtua",
+      "Psychiatry - Virtua",
+      "FM - RM",
+      "FM - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Virtua",
+      "IM - Virtua",
+      "*Elective",
+      "Pediatrics - Virtua",
+      "OB/GYN - Virtua",
+      "OMM/Pain",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Geriatrics - RM",
+      "Psychiatry - Virtua",
+      "FM - RM",
+      "FM - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Virtua",
+      "IM - Virtua",
+      "OMM/Pain",
+      "OB/GYN - Virtua",
+      "Pediatrics - Virtua",
+      "*Elective",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Geriatrics - RM",
+      "Psychiatry - Virtua",
+      "FM - RM",
+      "FM - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Virtua",
+      "FM - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Pediatrics - Virtua",
+      "*Elective",
+      "OMM/Pain",
+      "OB/GYN - Virtua",
+      "IM - Virtua",
+      "IM - Virtua",
+      "Psychiatry - Virtua",
+      "Geriatrics - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Virtua",
+      "FM - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "*Elective",
+      "Geriatrics - RM",
+      "Psychiatry - Virtua",
+      "Pediatrics - Virtua",
+      "OB/GYN - Virtua",
+      "OMM/Pain",
+      "IM - Virtua",
+      "IM - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "*Elective",
+      "Geriatrics - RM",
+      "Psychiatry - Virtua",
+      "Pediatrics - Virtua",
+      "IM - JH",
+      "IM - JH",
+      "OMM/Pain",
+      "OB/GYN - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "OB/GYN - Virtua",
+      "Pediatrics - Virtua",
+      "Geriatrics - RM",
+      "*Elective",
+      "Psychiatry - Virtua",
+      "OMM/Pain",
+      "IM - Virtua",
+      "IM - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Virtua",
+      "IM - Virtua",
+      "FM - RM",
+      "FM - RM",
+      "OB/GYN - Virtua",
+      "*Elective",
+      "Pediatrics - Virtua",
+      "Geriatrics - RM",
+      "Psychiatry - Virtua",
+      "OMM/Pain",
+      "Surgery - Virtua",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Virtua",
+      "OMM/Pain",
+      "IM - Virtua",
+      "IM - Virtua",
+      "OB/GYN - Virtua",
+      "*Elective",
+      "FM - RM",
+      "FM - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Geriatrics - RM",
+      "Pediatrics - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Virtua",
+      "OMM/Pain",
+      "IM - Virtua",
+      "IM - Virtua",
+      "Geriatrics - RM",
+      "*Elective",
+      "FM - RM",
+      "FM - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "OB/GYN - Virtua",
+      "Pediatrics - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "OB/GYN - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Geriatrics - RM",
+      "Pediatrics - Virtua",
+      "IM - Virtua",
+      "IM - Virtua",
+      "FM - RM",
+      "FM - RM",
+      "Psychiatry - Virtua",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "OB/GYN - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Psychiatry - Ancora",
+      "Geriatrics - RM",
+      "IM - Virtua",
+      "IM - Virtua",
+      "FM - RM",
+      "FM - RM",
+      "*Elective",
+      "Pediatrics - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "OB/GYN - Virtua",
+      "Psychiatry - Ancora",
+      "Geriatrics - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "IM - Virtua",
+      "IM - Virtua",
+      "FM - RM",
+      "FM - RM",
+      "*Elective",
+      "Pediatrics - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "OB/GYN - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua",
+      "IM - Virtua",
+      "IM - Virtua",
+      "*Elective",
+      "Geriatrics - RM",
+      "Pediatrics - Virtua",
+      "Psychiatry - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - RM",
+      "Psychiatry - Virtua",
+      "OMM/Pain",
+      "Pediatrics - Virtua",
+      "FM - Virtua",
+      "FM - Virtua",
+      "IM - Virtua",
+      "IM - Virtua",
+      "*Elective",
+      "OB/GYN - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - RM",
+      "Psychiatry - Virtua",
+      "OMM/Pain",
+      "Pediatrics - Virtua",
+      "FM - Virtua",
+      "FM - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "OB/GYN - Virtua",
+      "*Elective",
+      "IM - Virtua",
+      "IM - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "Psychiatry - Virtua",
+      "Geriatrics - RM",
+      "Pediatrics - Virtua",
+      "FM - Virtua",
+      "FM - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "OB/GYN - Virtua",
+      "*Elective",
+      "IM - Virtua",
+      "IM - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Virtua",
+      "Pediatrics - Virtua",
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "FM - Virtua",
+      "FM - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "IM - Virtua",
+      "IM - Virtua",
+      "*Elective",
+      "Psychiatry - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Virtua",
+      "Pediatrics - Virtua",
+      "FM - RM",
+      "FM - RM",
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "IM - Virtua",
+      "IM - Virtua",
+      "*Elective",
+      "Psychiatry - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Virtua",
+      "Pediatrics - Virtua",
+      "OMM/Pain",
+      "Psychiatry - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "Geriatrics - RM",
+      "*Elective",
+      "IM - Virtua",
+      "IM - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Virtua",
+      "Geriatrics - RM",
+      "OB/GYN - Virtua",
+      "OMM/Pain",
+      "IM - Virtua",
+      "IM - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "*Elective",
+      "Pediatrics - Virtua",
+      "FM - Virtua",
+      "FM - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Virtua",
+      "Psychiatry - Ancora",
+      "OB/GYN - Virtua",
+      "Geriatrics - RM",
+      "FM - RM",
+      "FM - RM",
+      "IM - Virtua",
+      "IM - Virtua",
+      "OMM/Pain",
+      "*Elective",
+      "Surgery - Virtua",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "FM - RM",
+      "FM - RM",
+      "IM - JH",
+      "IM - JH",
+      "Pediatrics - Virtua",
+      "OB/GYN - Virtua",
+      "Psychiatry - Virtua",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Psychiatry - Virtua",
+      "Geriatrics - RM",
+      "IM - Virtua",
+      "IM - Virtua",
+      "FM - RM",
+      "FM - RM",
+      "OMM/Pain",
+      "OB/GYN - Virtua",
+      "Pediatrics - Virtua",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - RM",
+      "FM - RM",
+      "Pediatrics - Virtua",
+      "Psychiatry - Virtua",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - JH",
+      "IM - JH",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "*Elective",
+      "OB/GYN - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - RM",
+      "FM - RM",
+      "Geriatrics - RM",
+      "OB/GYN - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Pediatrics - Virtua",
+      "OMM/Pain",
+      "IM - Virtua",
+      "IM - Virtua",
+      "*Elective",
+      "Psychiatry - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - RM",
+      "FM - RM",
+      "Geriatrics - RM",
+      "Psychiatry - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "*Elective",
+      "OMM/Pain",
+      "OB/GYN - Virtua",
+      "Pediatrics - Virtua",
+      "IM - Virtua",
+      "IM - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - RM",
+      "FM - RM",
+      "Geriatrics - RM",
+      "Psychiatry - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "IM - JH",
+      "IM - JH",
+      "OB/GYN - Virtua",
+      "Pediatrics - Virtua",
+      "*Elective",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Virtua",
+      "FM - Virtua",
+      "Geriatrics - RM",
+      "Psychiatry - Ancora",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "OMM/Pain",
+      "*Elective",
+      "OB/GYN - Virtua",
+      "Pediatrics - Virtua",
+      "IM - Virtua",
+      "IM - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Virtua",
+      "IM - Virtua",
+      "OMM/Pain",
+      "OB/GYN - Virtua",
+      "Pediatrics - Virtua",
+      "Geriatrics - RM",
+      "FM - RM",
+      "FM - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Psychiatry - Virtua",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "OB/GYN - Virtua",
+      "*Elective",
+      "IM - JH",
+      "IM - JH",
+      "OMM/Pain",
+      "Psychiatry - Ancora",
+      "Pediatrics - Virtua",
+      "Geriatrics - RM",
+      "FM - Virtua",
+      "FM - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Virtua",
+      "Psychiatry - Ancora",
+      "IM - Virtua",
+      "IM - Virtua",
+      "OB/GYN - Virtua",
+      "Geriatrics - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua",
+      "OMM/Pain",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Virtua",
+      "Psychiatry - Ancora",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "OB/GYN - Virtua",
+      "Geriatrics - RM",
+      "IM - JH",
+      "IM - JH",
+      "FM - Virtua",
+      "FM - Virtua",
+      "OMM/Pain",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Virtua",
+      "Psychiatry - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "OB/GYN - Virtua",
+      "OMM/Pain",
+      "IM - JH",
+      "IM - JH",
+      "FM - Virtua",
+      "FM - Virtua",
+      "Geriatrics - RM",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Virtua",
+      "Psychiatry - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "IM - JH",
+      "IM - JH",
+      "FM - RM",
+      "FM - RM",
+      "OB/GYN - Virtua",
+      "OMM/Pain",
+      "*Elective",
+      "Geriatrics - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Virtua",
+      "Geriatrics - RM",
+      "Pediatrics - RM",
+      "OMM/Pain",
+      "IM - Virtua",
+      "IM - Virtua",
+      "FM - Virtua",
+      "FM - Virtua",
+      "Psychiatry - Virtua",
+      "*Elective",
+      "Surgery - Virtua",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - RM",
+      "Pediatrics - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "IM - Virtua",
+      "IM - Virtua",
+      "OMM/Pain",
+      "*Elective",
+      "FM - Virtua",
+      "FM - Virtua",
+      "OB/GYN - Virtua",
+      "Geriatrics - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - RM",
+      "Pediatrics - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "IM - JH",
+      "IM - JH",
+      "OMM/Pain",
+      "*Elective",
+      "OB/GYN - Virtua",
+      "Psychiatry - RM",
+      "FM - Virtua",
+      "FM - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - RM",
+      "Pediatrics - Virtua",
+      "IM - JH",
+      "IM - JH",
+      "OB/GYN - Virtua",
+      "*Elective",
+      "OMM/Pain",
+      "Psychiatry - Ancora",
+      "FM - RM",
+      "FM - RM",
+      "Surgery - Virtua",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Virtua",
+      "IM - Virtua",
+      "OB/GYN - Virtua",
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "*Elective",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua",
+      "Pediatrics - Virtua",
+      "Psychiatry - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - RM",
+      "OB/GYN - Virtua",
+      "IM - JH",
+      "IM - JH",
+      "OMM/Pain",
+      "*Elective",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua",
+      "Pediatrics - RM",
+      "Psychiatry - Ancora"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - RM",
+      "OB/GYN - Virtua",
+      "IM - JH",
+      "IM - JH",
+      "OMM/Pain",
+      "*Elective",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua",
+      "Pediatrics - RM",
+      "Psychiatry - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - RM",
+      "Pediatrics - RM",
+      "OB/GYN - Virtua",
+      "Geriatrics - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "IM - Virtua",
+      "IM - Virtua",
+      "FM - RM",
+      "FM - RM",
+      "OMM/Pain",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "OB/GYN - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua",
+      "Geriatrics - RM",
+      "Psychiatry - Virtua",
+      "IM - Virtua",
+      "IM - Virtua",
+      "Pediatrics - Virtua",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - RM",
+      "Geriatrics - RM",
+      "IM - Virtua",
+      "IM - Virtua",
+      "OMM/Pain",
+      "Pediatrics - Virtua",
+      "FM - Virtua",
+      "FM - Virtua",
+      "OB/GYN - Virtua",
+      "*Elective",
+      "Surgery - Virtua",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - RM",
+      "OMM/Pain",
+      "IM - Virtua",
+      "IM - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua",
+      "*Elective",
+      "Pediatrics - Virtua",
+      "Geriatrics - RM",
+      "OB/GYN - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - JH",
+      "IM - JH",
+      "Psychiatry - Virtua",
+      "Geriatrics - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Pediatrics - RM",
+      "*Elective",
+      "FM - RM",
+      "FM - RM",
+      "OB/GYN - Virtua",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Virtua",
+      "FM - Virtua",
+      "IM - Virtua",
+      "IM - Virtua",
+      "Pediatrics - Virtua",
+      "OB/GYN - Virtua",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "*Elective",
+      "Psychiatry - Ancora"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua",
+      "*Elective",
+      "Pediatrics - Virtua",
+      "Psychiatry - Ancora",
+      "OMM/Pain",
+      "IM - Virtua",
+      "IM - Virtua",
+      "Geriatrics - RM",
+      "OB/GYN - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - RM",
+      "OMM/Pain",
+      "FM - Virtua",
+      "FM - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "*Elective",
+      "Psychiatry - RM",
+      "Geriatrics - RM",
+      "OB/GYN - Virtua",
+      "IM - Virtua",
+      "IM - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - RM",
+      "FM - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Geriatrics - RM",
+      "Psychiatry - Virtua",
+      "*Elective",
+      "OB/GYN - Virtua",
+      "OMM/Pain",
+      "Pediatrics - RM",
+      "IM - JH",
+      "IM - JH"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Virtua",
+      "OB/GYN - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua",
+      "OMM/Pain",
+      "Pediatrics - Virtua",
+      "Geriatrics - RM",
+      "*Elective",
+      "IM - JH",
+      "IM - JH"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Geriatrics - RM",
+      "Pediatrics - Virtua",
+      "IM - JH",
+      "IM - JH",
+      "*Elective",
+      "Psychiatry - RM",
+      "OMM/Pain",
+      "OB/GYN - Virtua",
+      "FM - RM",
+      "FM - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "Psychiatry - RM",
+      "OB/GYN - Virtua",
+      "IM - JH",
+      "IM - JH",
+      "FM - Virtua",
+      "FM - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Pediatrics - RM",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Ancora",
+      "Geriatrics - RM",
+      "OB/GYN - Virtua",
+      "OMM/Pain",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "IM - JH",
+      "IM - JH",
+      "*Elective",
+      "Pediatrics - Virtua",
+      "FM - Virtua",
+      "FM - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "Pediatrics - Virtua",
+      "OB/GYN - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua",
+      "*Elective",
+      "Psychiatry - Ancora",
+      "IM - JH",
+      "IM - JH"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua",
+      "*Elective",
+      "Psychiatry - Ancora",
+      "Pediatrics - Virtua",
+      "OB/GYN - Virtua",
+      "IM - JH",
+      "IM - JH",
+      "OMM/Pain",
+      "Geriatrics - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua",
+      "*Elective",
+      "Psychiatry - Ancora",
+      "Pediatrics - Virtua",
+      "OB/GYN - Virtua",
+      "IM - JH",
+      "IM - JH",
+      "OMM/Pain",
+      "Geriatrics - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua",
+      "OMM/Pain",
+      "Psychiatry - RM",
+      "IM - JH",
+      "IM - JH",
+      "*Elective",
+      "Pediatrics - RM",
+      "OB/GYN - Virtua",
+      "Geriatrics - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua",
+      "*Elective",
+      "OMM/Pain",
+      "OB/GYN - Virtua",
+      "Geriatrics - RM",
+      "Psychiatry - Ancora",
+      "Pediatrics - RM",
+      "IM - JH",
+      "IM - JH"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - JH",
+      "IM - JH",
+      "OMM/Pain",
+      "*Elective",
+      "FM - RM",
+      "FM - RM",
+      "OB/GYN - Virtua",
+      "Pediatrics - Virtua",
+      "Psychiatry - Ancora",
+      "Geriatrics - RM",
+      "Surgery - Virtua",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - JH",
+      "IM - JH",
+      "*Elective",
+      "OMM/Pain",
+      "FM - RM",
+      "FM - RM",
+      "OB/GYN - Virtua",
+      "Psychiatry - RM",
+      "Pediatrics - RM",
+      "Geriatrics - RM",
+      "Surgery - Virtua",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - JH",
+      "IM - JH",
+      "Pediatrics - Virtua",
+      "*Elective",
+      "FM - RM",
+      "FM - RM",
+      "OB/GYN - Virtua",
+      "Psychiatry - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "OMM/Pain",
+      "Geriatrics - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - JH",
+      "IM - JH",
+      "Psychiatry - Ancora",
+      "Geriatrics - RM",
+      "Pediatrics - RM",
+      "*Elective",
+      "FM - RM",
+      "FM - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "OMM/Pain",
+      "OB/GYN - Virtua"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "Psychiatry - RM",
+      "IM - JH",
+      "IM - JH",
+      "*Elective",
+      "OB/GYN - Virtua",
+      "Pediatrics - Virtua",
+      "Geriatrics - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "Psychiatry - RM",
+      "IM - JH",
+      "IM - JH",
+      "Pediatrics - Virtua",
+      "OB/GYN - Virtua",
+      "*Elective",
+      "Geriatrics - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "Psychiatry - Virtua",
+      "IM - JH",
+      "IM - JH",
+      "Geriatrics - RM",
+      "OB/GYN - Virtua",
+      "*Elective",
+      "Pediatrics - RM",
+      "FM - RM",
+      "FM - RM",
+      "Surgery - Virtua",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - RM",
+      "FM - RM",
+      "Geriatrics - RM",
+      "Psychiatry - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Pediatrics - RM",
+      "*Elective",
+      "IM - JH",
+      "IM - JH",
+      "OB/GYN - Virtua",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "Pediatrics - SJ FMC",
+      "Psychiatry - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua",
+      "OB/GYN - Virtua",
+      "OMM/Pain",
+      "IM - Virtua",
+      "IM - Virtua",
+      "*Elective",
+      "Geriatrics - RM"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "OB/GYN - Virtua",
+      "Pediatrics - SJ FMC",
+      "FM - RM",
+      "FM - RM",
+      "IM - JH",
+      "IM - JH",
+      "*Elective",
+      "Psychiatry - Virtua",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "Surgery - Virtua",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "OB/GYN - Virtua",
+      "Geriatrics - RM",
+      "Pediatrics - SJ FMC",
+      "OMM/Pain",
+      "IM - Virtua",
+      "IM - Virtua",
+      "FM - RM",
+      "FM - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Psychiatry - RM",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "IM - Virtua",
+      "IM - Virtua",
+      "OMM/Pain",
+      "*Elective",
+      "OB/GYN - Virtua",
+      "Psychiatry - RM",
+      "Pediatrics - SJ FMC",
+      "Geriatrics - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Psychiatry - RM",
+      "Pediatrics - SJ FMC",
+      "FM - RM",
+      "FM - RM",
+      "IM - JH",
+      "IM - JH",
+      "OB/GYN - Virtua",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "FM - RM",
+      "FM - RM",
+      "IM - JH",
+      "IM - JH",
+      "OMM/Pain",
+      "Pediatrics - SJ FMC",
+      "Psychiatry - Virtua",
+      "*Elective",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Geriatrics - RM",
+      "OB/GYN - Virtua"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "FM - RM",
+      "FM - RM",
+      "Psychiatry - RM",
+      "Pediatrics - SJ FMC",
+      "IM - JH",
+      "IM - JH",
+      "*Elective",
+      "OB/GYN - Virtua"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "IM - JH",
+      "IM - JH",
+      "*Elective",
+      "OMM/Pain",
+      "FM - RM",
+      "FM - RM",
+      "OB/GYN - Virtua",
+      "Psychiatry - RM",
+      "Pediatrics - SJ FMC",
+      "Geriatrics - RM",
+      "Surgery - Virtua",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "OB/GYN - Virtua",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "Psychiatry - RM",
+      "IM - Virtua",
+      "IM - Virtua",
+      "FM - RM",
+      "FM - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "*Elective",
+      "Pediatrics - SJ FMC"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "Geriatrics - RM",
+      "Pediatrics - RM",
+      "OB/GYN - St. Francis",
+      "OMM/Pain",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua",
+      "*Elective",
+      "Psychiatry - RM",
+      "IM - JH",
+      "IM - JH"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "IM - JH",
+      "IM - JH",
+      "OMM/Pain",
+      "*Elective",
+      "FM - RM",
+      "FM - RM",
+      "OB/GYN - St. Francis",
+      "Geriatrics - RM",
+      "Pediatrics - Virtua",
+      "Psychiatry - RM",
+      "Surgery - Virtua",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "Pediatrics - RM",
+      "OB/GYN - St. Francis",
+      "IM - Virtua",
+      "IM - Virtua",
+      "FM - Virtua",
+      "FM - Virtua",
+      "Psychiatry - RM",
+      "*Elective",
+      "Surgery - Virtua",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "FM - RM",
+      "FM - RM",
+      "IM - JH",
+      "IM - JH",
+      "Psychiatry - RM",
+      "OB/GYN - Virtua",
+      "*Elective",
+      "Pediatrics - RM",
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "Surgery - St. Francis",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "OMM/Pain",
+      "OB/GYN - St. Francis",
+      "Psychiatry - RM",
+      "*Elective",
+      "Pediatrics - Virtua",
+      "Geriatrics - RM",
+      "IM - JH",
+      "IM - JH"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "IM - JH",
+      "IM - JH",
+      "*Elective",
+      "Geriatrics - RM",
+      "Pediatrics - Virtua",
+      "OB/GYN - Virtua",
+      "Surgery - Ocean",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "Psychiatry - RM",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "FM - Virtua",
+      "FM - Virtua",
+      "Geriatrics - RM",
+      "OB/GYN - Virtua",
+      "IM - St. Francis",
+      "IM - St. Francis",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Psychiatry - RM",
+      "OMM/Pain",
+      "*Elective",
+      "Pediatrics - Virtua"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "Geriatrics - RM",
+      "*Elective",
+      "Psychiatry - RM",
+      "Pediatrics - Virtua",
+      "OMM/Pain",
+      "OB/GYN - St. Francis",
+      "IM - JH",
+      "IM - JH"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "FM - RM",
+      "FM - RM",
+      "Psychiatry - RM",
+      "Pediatrics - Virtua",
+      "IM - JH",
+      "IM - JH",
+      "Surgery - Nazareth",
+      "Surg/CSL",
+      "OMM/Pain",
+      "*Elective",
+      "OB/GYN - Virtua",
+      "Geriatrics - RM"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "Psychiatry - RM",
+      "OMM/Pain",
+      "IM - Virtua",
+      "IM - Virtua",
+      "Surgery - St. Mary",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua",
+      "*Elective",
+      "Geriatrics - RM",
+      "Pediatrics - Virtua",
+      "OB/GYN - Virtua"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "FM - Virtua",
+      "FM - Virtua",
+      "OMM/Pain",
+      "*Elective",
+      "Psychiatry - Virtua",
+      "OB/GYN - Virtua",
+      "Pediatrics - Virtua",
+      "Geriatrics - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "IM - St. Mary",
+      "IM - St. Mary"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "FM - Virtua",
+      "FM - Virtua",
+      "IM - Virtua",
+      "IM - Virtua",
+      "OMM/Pain",
+      "Psychiatry - Virtua",
+      "OB/GYN - Virtua",
+      "*Elective",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Geriatrics - RM",
+      "Pediatrics - Virtua"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Pediatrics - Virtua",
+      "*Elective",
+      "IM - Nazareth",
+      "IM - Nazareth",
+      "Geriatrics - RM",
+      "OB/GYN - Virtua",
+      "Psychiatry - RM",
+      "OMM/Pain",
+      "FM - Virtua",
+      "FM - Virtua"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "Surgery - Ocean",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua",
+      "*Elective",
+      "Psychiatry - RM",
+      "OMM/Pain",
+      "OB/GYN - Virtua",
+      "IM - JH",
+      "IM - JH",
+      "Pediatrics - Virtua",
+      "Geriatrics - RM"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "*Elective",
+      "Pediatrics - Virtua",
+      "Geriatrics - RM",
+      "OB/GYN - Virtua",
+      "Psychiatry - RM",
+      "OMM/Pain",
+      "IM - Nazareth",
+      "IM - Nazareth"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "Geriatrics - RM",
+      "OB/GYN - St. Francis",
+      "Psychiatry - RM",
+      "Pediatrics - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "OMM/Pain",
+      "*Elective",
+      "IM - JH",
+      "IM - JH",
+      "FM - RM",
+      "FM - RM"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "FM - RM",
+      "FM - RM",
+      "OB/GYN - Virtua",
+      "Pediatrics - RM",
+      "Surgery - Nazareth",
+      "Surg/CSL",
+      "IM - JH",
+      "IM - JH",
+      "OMM/Pain",
+      "*Elective",
+      "Psychiatry - RM",
+      "Geriatrics - RM"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "IM - Nazareth",
+      "IM - Nazareth",
+      "*Elective",
+      "Psychiatry - Virtua",
+      "FM - RM",
+      "FM - RM",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "Pediatrics - RM",
+      "OB/GYN - Virtua",
+      "Geriatrics - RM",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "Psychiatry - RM",
+      "Pediatrics - RM",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - Virtua",
+      "IM - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "*Elective",
+      "OB/GYN - St. Francis"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "IM - St. Francis",
+      "IM - St. Francis",
+      "Geriatrics - RM",
+      "*Elective",
+      "Pediatrics - RM",
+      "OB/GYN - Virtua",
+      "OMM/Pain",
+      "Psychiatry - Virtua",
+      "FM - RM",
+      "FM - RM",
+      "Surgery - Virtua",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "Psychiatry - Ancora",
+      "Geriatrics - RM",
+      "IM - St. Mary",
+      "IM - St. Mary",
+      "OMM/Pain",
+      "OB/GYN - Virtua",
+      "Surgery - Virtua",
+      "Surg/CSL",
+      "FM - Virtua",
+      "FM - Virtua",
+      "*Elective",
+      "Pediatrics - RM"
+     ]
+    },
+    {
+     "travel": true,
+     "b": [
+      "FM - RM",
+      "FM - RM",
+      "Surgery - St. Francis",
+      "Surg/CSL",
+      "Psychiatry - Virtua",
+      "Pediatrics - RM",
+      "OB/GYN - Virtua",
+      "OMM/Pain",
+      "IM - St. Francis",
+      "IM - St. Francis",
+      "Geriatrics - RM",
+      "*Elective"
+     ]
+    }
+   ]
+  },
+  "trinitynorth": {
+   "label": "Trinity Mid Atlantic North (2)",
+   "seats": 2,
+   "tracks": [
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Nazareth",
+      "Surg/CSL",
+      "IM - Nazareth",
+      "IM - Nazareth",
+      "FM - St. Mary",
+      "FM - St. Mary",
+      "*Elective",
+      "Pediatrics - RM",
+      "Psychiatry - TPH",
+      "Geriatrics - PCOM",
+      "OB/GYN - Virtua",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - TPH",
+      "OMM/Pain",
+      "Surgery - Nazareth",
+      "Surg/CSL",
+      "*Elective",
+      "Pediatrics - RM",
+      "IM - Nazareth",
+      "IM - Nazareth",
+      "FM - St. Mary",
+      "FM - St. Mary",
+      "OB/GYN - St. Francis",
+      "Geriatrics - PCOM"
+     ]
+    }
+   ]
+  },
+  "trinitysouth": {
+   "label": "Trinity Mid Atlantic South (4)",
+   "seats": 4,
+   "tracks": [
+    {
+     "travel": false,
+     "b": [
+      "Surgery - St. Francis",
+      "Surg/CSL",
+      "OMM/PM&R",
+      "Pediatrics - RM",
+      "Geriatrics - RM",
+      "*Elective",
+      "Psychiatry - Ancora",
+      "OB/GYN - St. Francis",
+      "FM - St. Francis",
+      "FM - St. Francis",
+      "IM - St. Francis",
+      "IM - St. Francis"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "FM - St. Mary",
+      "FM - St. Mary",
+      "Surgery - St. Francis",
+      "Surg/CSL",
+      "IM - St. Mary",
+      "IM - St. Mary",
+      "OB/GYN - St. Francis",
+      "*Elective",
+      "Psychiatry - Ancora",
+      "Pediatrics - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - St. Francis",
+      "Geriatrics - RM",
+      "Pediatrics - RM",
+      "Psychiatry - Ancora",
+      "FM - St. Francis",
+      "FM - St. Francis",
+      "IM - St. Francis",
+      "IM - St. Francis",
+      "Surgery - St. Francis",
+      "Surg/CSL",
+      "OMM/PM&R",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - St. Francis",
+      "IM - St. Francis",
+      "OB/GYN - St. Francis",
+      "Pediatrics - Inspira",
+      "Surgery - St. Francis",
+      "Surg/CSL",
+      "*Elective",
+      "Psychiatry - Ancora",
+      "FM - St. Francis",
+      "FM - St. Francis"
+     ]
+    }
+   ]
+  },
+  "holyname": {
+   "label": "Holy Name (32)",
+   "seats": 32,
+   "tracks": [
+    {
+     "travel": false,
+     "b": [
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "*Elective",
+      "OB/GYN - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "Pediatrics - Holy Name",
+      "Psychiatry - Holy Name",
+      "Geriatrics - Holy Name",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "*Elective",
+      "Psychiatry - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "Pediatrics - Holy Name",
+      "OB/GYN - Holy Name",
+      "Geriatrics - Holy Name",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "*Elective",
+      "Psychiatry - Holy Name",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "Pediatrics - Holy Name",
+      "OB/GYN - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "Geriatrics - RM",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - Holy Name",
+      "OMM/Pain",
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "*Elective",
+      "Pediatrics - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "Psychiatry - Holy Name",
+      "OB/GYN - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - Holy Name",
+      "OMM/Pain",
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "*Elective",
+      "Psychiatry - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "Pediatrics - Holy Name",
+      "OB/GYN - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Holy Name",
+      "OMM/Pain",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "*Elective",
+      "Geriatrics - Holy Name",
+      "IM - Englewood",
+      "IM - Englewood",
+      "Pediatrics - Holy Name",
+      "OB/GYN - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Holy Name",
+      "OB/GYN - Holy Name",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "*Elective",
+      "Psychiatry - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "FM - Holy Name",
+      "FM - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Holy Name",
+      "OB/GYN - Holy Name",
+      "Geriatrics - Holy Name",
+      "OMM/Pain",
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "Psychiatry - Holy Name",
+      "*Elective",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "FM - Holy Name",
+      "FM - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Holy Name",
+      "OB/GYN - Holy Name",
+      "Geriatrics - Holy Name",
+      "OMM/Pain",
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "Psychiatry - Holy Name",
+      "*Elective",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "FM - Holy Name",
+      "FM - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "Pediatrics - Holy Name",
+      "OB/GYN - Holy Name",
+      "OMM/Pain",
+      "Psychiatry - Holy Name",
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "*Elective",
+      "Geriatrics - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "OB/GYN - Holy Name",
+      "*Elective",
+      "Pediatrics - Holy Name",
+      "OMM/Pain",
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "Geriatrics - Holy Name",
+      "Psychiatry - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "OB/GYN - Holy Name",
+      "Pediatrics - Holy Name",
+      "Psychiatry - Greystone",
+      "*Elective",
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "OMM/Pain",
+      "Geriatrics - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "Pediatrics - Holy Name",
+      "OB/GYN - Holy Name",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "*Elective",
+      "Psychiatry - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "Pediatrics - Holy Name",
+      "OB/GYN - Holy Name",
+      "Geriatrics - Holy Name",
+      "OMM/Pain",
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "*Elective",
+      "Psychiatry - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "Geriatrics - Holy Name",
+      "OB/GYN - Holy Name",
+      "OMM/Pain",
+      "Pediatrics - Holy Name",
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "Psychiatry - Greystone",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Holy Name",
+      "Pediatrics - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "Geriatrics - RM",
+      "Psychiatry - Holy Name",
+      "*Elective",
+      "OMM/Pain",
+      "IM - Holy Name",
+      "IM - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Holy Name",
+      "Pediatrics - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "*Elective",
+      "Psychiatry - Greystone",
+      "Geriatrics - Holy Name",
+      "OMM/Pain",
+      "IM - Holy Name",
+      "IM - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - RM",
+      "Pediatrics - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "Psychiatry - Holy Name",
+      "*Elective",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "OB/GYN - Holy Name",
+      "OMM/Pain",
+      "IM - Holy Name",
+      "IM - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "Psychiatry - Holy Name",
+      "IM - Englewood",
+      "IM - Englewood",
+      "Geriatrics - Holy Name",
+      "*Elective",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "OB/GYN - Holy Name",
+      "Pediatrics - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "Psychiatry - Greystone",
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "*Elective",
+      "Geriatrics - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "OB/GYN - Holy Name",
+      "Pediatrics - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "Psychiatry - Holy Name",
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "*Elective",
+      "Geriatrics - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "OB/GYN - Holy Name",
+      "Pediatrics - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Holy Name",
+      "Geriatrics - Holy Name",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "OB/GYN - Holy Name",
+      "*Elective",
+      "OMM/Pain",
+      "Pediatrics - Holy Name",
+      "IM - Englewood",
+      "IM - Englewood"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Holy Name",
+      "Geriatrics - Holy Name",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "OB/GYN - Holy Name",
+      "OMM/Pain",
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "*Elective",
+      "Pediatrics - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "Psychiatry - Greystone",
+      "Pediatrics - Holy Name",
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "OMM/Pain",
+      "Geriatrics - Holy Name",
+      "OB/GYN - Holy Name",
+      "*Elective",
+      "Surgery - Holy Name",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "Psychiatry - Holy Name",
+      "*Elective",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "OB/GYN - Holy Name",
+      "Pediatrics - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "OMM/Pain",
+      "Geriatrics - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Englewood",
+      "IM - Englewood",
+      "Psychiatry - Holy Name",
+      "*Elective",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "OB/GYN - Holy Name",
+      "Pediatrics - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "OMM/Pain",
+      "Geriatrics - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "OB/GYN - Holy Name",
+      "Pediatrics - Holy Name",
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "IM - Holy Name",
+      "IM - Holy Name",
+      "Psychiatry - Holy Name",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "OMM/Pain",
+      "Geriatrics - Holy Name",
+      "IM - Englewood",
+      "IM - Englewood",
+      "Psychiatry - Greystone",
+      "OB/GYN - Holy Name",
+      "Pediatrics - Holy Name",
+      "*Elective",
+      "FM - Holy Name",
+      "FM - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "OMM/Pain",
+      "Geriatrics - Holy Name",
+      "OB/GYN - Holy Name",
+      "Pediatrics - Holy Name",
+      "IM - Englewood",
+      "IM - Englewood",
+      "Psychiatry - Holy Name",
+      "*Elective",
+      "FM - Holy Name",
+      "FM - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Holy Name",
+      "Geriatrics - RM",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "Psychiatry - Holy Name",
+      "Pediatrics - Holy Name",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "OMM/Pain",
+      "*Elective",
+      "IM - Holy Name",
+      "IM - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "Psychiatry - Greystone",
+      "OB/GYN - Holy Name",
+      "OMM/Pain",
+      "Pediatrics - Holy Name",
+      "Geriatrics - Holy Name",
+      "*Elective",
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "IM - Englewood",
+      "IM - Englewood"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Holy Name",
+      "FM - Holy Name",
+      "Surgery - Holy Name",
+      "Surg/CSL",
+      "IM - Englewood",
+      "IM - Englewood",
+      "Pediatrics - Holy Name",
+      "OB/GYN - Holy Name",
+      "Psychiatry - Holy Name",
+      "Geriatrics - RM",
+      "*Elective",
+      "OMM/Pain"
+     ]
+    }
+   ]
+  },
+  "atlanticare": {
+   "label": "Atlanticare (12)",
+   "seats": 12,
+   "tracks": [
+    {
+     "travel": false,
+     "b": [
+      "IM - AtlantiCare",
+      "IM - AtlantiCare",
+      "*Elective",
+      "Psychiatry - AtlantiCare",
+      "Surgery - AtlantiCare",
+      "Surg/CSL",
+      "FM - AtlantiCare",
+      "FM - AtlantiCare",
+      "Pediatrics - AtlantiCare",
+      "OB/GYN - AtlantiCare",
+      "Geriatrics - RM",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - AtlantiCare",
+      "IM - AtlantiCare",
+      "Psychiatry - AtlantiCare",
+      "*Elective",
+      "Surgery - AtlantiCare",
+      "Surg/CSL",
+      "FM - AtlantiCare",
+      "FM - AtlantiCare",
+      "OB/GYN - AtlantiCare",
+      "Pediatrics - AtlantiCare",
+      "OMM/Pain",
+      "Geriatrics - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - AtlantiCare",
+      "IM - AtlantiCare",
+      "*Elective",
+      "Psychiatry - AtlantiCare",
+      "Surgery - AtlantiCare",
+      "Surg/CSL",
+      "FM - AtlantiCare",
+      "FM - AtlantiCare",
+      "OB/GYN - AtlantiCare",
+      "Pediatrics - AtlantiCare"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "IM - AtlantiCare",
+      "IM - AtlantiCare",
+      "Psychiatry - AtlantiCare",
+      "*Elective",
+      "Surgery - AtlantiCare",
+      "Surg/CSL",
+      "FM - AtlantiCare",
+      "FM - AtlantiCare",
+      "Pediatrics - AtlantiCare",
+      "OB/GYN - AtlantiCare"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - AtlantiCare",
+      "OB/GYN - AtlantiCare",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - AtlantiCare",
+      "IM - AtlantiCare",
+      "*Elective",
+      "Psychiatry - AtlantiCare",
+      "Surgery - AtlantiCare",
+      "Surg/CSL",
+      "FM - AtlantiCare",
+      "FM - AtlantiCare"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - AtlantiCare",
+      "Pediatrics - AtlantiCare",
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "IM - AtlantiCare",
+      "IM - AtlantiCare",
+      "Psychiatry - AtlantiCare",
+      "*Elective",
+      "Surgery - AtlantiCare",
+      "Surg/CSL",
+      "FM - AtlantiCare",
+      "FM - AtlantiCare"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - AtlantiCare",
+      "FM - AtlantiCare",
+      "Pediatrics - AtlantiCare",
+      "OB/GYN - AtlantiCare",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - AtlantiCare",
+      "IM - AtlantiCare",
+      "*Elective",
+      "Psychiatry - AtlantiCare",
+      "Surgery - AtlantiCare",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - AtlantiCare",
+      "FM - AtlantiCare",
+      "OB/GYN - AtlantiCare",
+      "Pediatrics - AtlantiCare",
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "IM - AtlantiCare",
+      "IM - AtlantiCare",
+      "Psychiatry - AtlantiCare",
+      "*Elective",
+      "Surgery - AtlantiCare",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - AtlantiCare",
+      "Surg/CSL",
+      "FM - AtlantiCare",
+      "FM - AtlantiCare",
+      "Pediatrics - AtlantiCare",
+      "OB/GYN - AtlantiCare",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - AtlantiCare",
+      "IM - AtlantiCare",
+      "*Elective",
+      "Psychiatry - AtlantiCare"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - AtlantiCare",
+      "Surg/CSL",
+      "FM - AtlantiCare",
+      "FM - AtlantiCare",
+      "OB/GYN - AtlantiCare",
+      "Pediatrics - AtlantiCare",
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "IM - AtlantiCare",
+      "IM - AtlantiCare",
+      "Psychiatry - AtlantiCare",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - AtlantiCare",
+      "Psychiatry - AtlantiCare",
+      "Surgery - AtlantiCare",
+      "Surg/CSL",
+      "FM - AtlantiCare",
+      "FM - AtlantiCare",
+      "*Elective",
+      "OB/GYN - AtlantiCare",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - AtlantiCare",
+      "IM - AtlantiCare"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - AtlantiCare",
+      "OB/GYN - AtlantiCare",
+      "Surgery - AtlantiCare",
+      "Surg/CSL",
+      "FM - AtlantiCare",
+      "FM - AtlantiCare",
+      "Pediatrics - AtlantiCare",
+      "*Elective",
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "IM - AtlantiCare",
+      "IM - AtlantiCare"
+     ]
+    }
+   ]
+  },
+  "hudson": {
+   "label": "Hudson (20)",
+   "seats": 20,
+   "tracks": [
+    {
+     "travel": false,
+     "b": [
+      "IM - Hudson",
+      "IM - Hudson",
+      "*Elective",
+      "Psychiatry - Hudson",
+      "Surgery - Hudson",
+      "Surg/CSL",
+      "FM - Hudson",
+      "FM - Hudson",
+      "Pediatrics - Holy Name",
+      "OB/GYN - Hudson",
+      "Geriatrics - Hudson",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Hudson",
+      "IM - Hudson",
+      "Psychiatry - Hudson",
+      "*Elective",
+      "Surgery - Hudson",
+      "Surg/CSL",
+      "FM - Hudson",
+      "FM - Hudson",
+      "OB/GYN - Hudson",
+      "Pediatrics - Holy Name",
+      "OMM/Pain",
+      "Geriatrics - Hudson"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - Hudson",
+      "OMM/Pain",
+      "IM - Englewood",
+      "IM - Englewood",
+      "*Elective",
+      "Psychiatry - Hudson",
+      "Surgery - Hudson",
+      "Surg/CSL",
+      "FM - Hudson",
+      "FM - Hudson",
+      "Pediatrics - Holy Name",
+      "OB/GYN - Hudson"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "Geriatrics - Hudson",
+      "IM - Hudson",
+      "IM - Hudson",
+      "Psychiatry - Hudson",
+      "*Elective",
+      "Surgery - Hudson",
+      "Surg/CSL",
+      "FM - Hudson",
+      "FM - Hudson",
+      "OB/GYN - Hudson",
+      "Pediatrics - Holy Name"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - RM",
+      "Psychiatry - Hudson",
+      "Geriatrics - Hudson",
+      "OMM/Pain",
+      "IM - Hudson",
+      "IM - Hudson",
+      "*Elective",
+      "OB/GYN - Hudson",
+      "Surgery - Hudson",
+      "Surg/CSL",
+      "FM - Hudson",
+      "FM - Hudson"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Hudson",
+      "Pediatrics - Holy Name",
+      "OMM/Pain",
+      "Geriatrics - Hudson",
+      "IM - Hudson",
+      "IM - Hudson",
+      "Psychiatry - Hudson",
+      "*Elective",
+      "Surgery - Hudson",
+      "Surg/CSL",
+      "FM - Hudson",
+      "FM - Hudson"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Hudson",
+      "FM - Hudson",
+      "Pediatrics - Holy Name",
+      "OB/GYN - Hudson",
+      "Geriatrics - Hudson",
+      "OMM/Pain",
+      "IM - Hudson",
+      "IM - Hudson",
+      "*Elective",
+      "Psychiatry - Hudson",
+      "Surgery - Hudson",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Hudson",
+      "FM - Hudson",
+      "OB/GYN - Hudson",
+      "Pediatrics - Holy Name",
+      "OMM/Pain",
+      "Geriatrics - Hudson",
+      "IM - Hudson",
+      "IM - Hudson",
+      "Psychiatry - Hudson",
+      "*Elective",
+      "Surgery - Hudson",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Hudson",
+      "Surg/CSL",
+      "FM - Hudson",
+      "FM - Hudson",
+      "Pediatrics - Holy Name",
+      "OB/GYN - Hudson",
+      "Geriatrics - Hudson",
+      "OMM/Pain",
+      "IM - Hudson",
+      "IM - Hudson",
+      "*Elective",
+      "Psychiatry - Hudson"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Hudson",
+      "Surg/CSL",
+      "FM - Hudson",
+      "FM - Hudson",
+      "OB/GYN - Hudson",
+      "Pediatrics - Holy Name",
+      "OMM/Pain",
+      "Geriatrics - Hudson",
+      "IM - Hudson",
+      "IM - Hudson",
+      "Psychiatry - Hudson",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Holy Name",
+      "Psychiatry - Hudson",
+      "Surgery - Hudson",
+      "Surg/CSL",
+      "FM - Hudson",
+      "FM - Hudson",
+      "*Elective",
+      "OB/GYN - Hudson",
+      "Geriatrics - Hudson",
+      "OMM/Pain",
+      "IM - Hudson",
+      "IM - Hudson"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Hudson",
+      "OB/GYN - Hudson",
+      "Surgery - Hudson",
+      "Surg/CSL",
+      "FM - Hudson",
+      "FM - Hudson",
+      "Pediatrics - Holy Name",
+      "*Elective",
+      "OMM/Pain",
+      "Geriatrics - Hudson",
+      "IM - Hudson",
+      "IM - Hudson"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Englewood",
+      "IM - Englewood",
+      "Surgery - Hudson",
+      "Surg/CSL",
+      "*Elective",
+      "Psychiatry - Hudson",
+      "Pediatrics - Holy Name",
+      "OMM/Pain",
+      "Geriatrics - Hudson",
+      "OB/GYN - Hudson",
+      "FM - Hudson",
+      "FM - Hudson"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Hudson",
+      "IM - Hudson",
+      "Psychiatry - Hudson",
+      "*Elective",
+      "Surgery - Hudson",
+      "Surg/CSL",
+      "FM - Hudson",
+      "FM - Hudson",
+      "OB/GYN - Hudson",
+      "Pediatrics - Holy Name",
+      "OMM/Pain",
+      "Geriatrics - Hudson"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - Hudson",
+      "Psychiatry - Greystone",
+      "IM - Hudson",
+      "IM - Hudson",
+      "*Elective",
+      "OMM/Pain",
+      "Surgery - Hudson",
+      "Surg/CSL",
+      "FM - Hudson",
+      "FM - Hudson",
+      "Pediatrics - Holy Name",
+      "OB/GYN - Hudson"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - RM",
+      "Geriatrics - Hudson",
+      "IM - Hudson",
+      "IM - Hudson",
+      "Psychiatry - Hudson",
+      "*Elective",
+      "Surgery - Hudson",
+      "Surg/CSL",
+      "FM - Hudson",
+      "FM - Hudson",
+      "OB/GYN - Hudson",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Hudson",
+      "OB/GYN - Hudson",
+      "Geriatrics - Hudson",
+      "OMM/Pain",
+      "IM - Hudson",
+      "IM - Hudson",
+      "*Elective",
+      "Pediatrics - Holy Name",
+      "Surgery - Hudson",
+      "Surg/CSL",
+      "FM - Hudson",
+      "FM - Hudson"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Hudson",
+      "OMM/Pain",
+      "Pediatrics - Holy Name",
+      "Psychiatry - Hudson",
+      "FM - Hudson",
+      "FM - Hudson",
+      "Geriatrics - Hudson",
+      "*Elective",
+      "Surgery - Hudson",
+      "Surg/CSL",
+      "IM - Hudson",
+      "IM - Hudson"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Hudson",
+      "FM - Hudson",
+      "Pediatrics - Holy Name",
+      "OB/GYN - Hudson",
+      "Geriatrics - Hudson",
+      "OMM/Pain",
+      "IM - Hudson",
+      "IM - Hudson",
+      "*Elective",
+      "Psychiatry - Hudson",
+      "Surgery - Hudson",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Hudson",
+      "Surg/CSL",
+      "FM - Hudson",
+      "FM - Hudson",
+      "OMM/Pain",
+      "OB/GYN - Hudson",
+      "Pediatrics - Holy Name",
+      "Geriatrics - Hudson",
+      "IM - Hudson",
+      "IM - Hudson",
+      "Psychiatry - Hudson",
+      "*Elective"
+     ]
+    }
+   ]
+  },
+  "capital": {
+   "label": "Capital (30)",
+   "seats": 30,
+   "tracks": [
+    {
+     "travel": false,
+     "b": [
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "*Elective",
+      "Psychiatry - Capital Health",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "Pediatrics - Capital Health",
+      "OB/GYN - Capital Health",
+      "Geriatrics - RM/Cap",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "*Elective",
+      "Psychiatry - Capital Health",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "Pediatrics - Capital Health",
+      "OB/GYN - Capital Health",
+      "Geriatrics - RM/Cap",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "*Elective",
+      "Psychiatry - TPH",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "Pediatrics - Capital Health",
+      "OB/GYN - Capital Health",
+      "Geriatrics - RM/Cap",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "Psychiatry - Capital Health",
+      "*Elective",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "OB/GYN - Capital Health",
+      "Pediatrics - Capital Health",
+      "OMM/Pain",
+      "Geriatrics - RM/Cap"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "Psychiatry - Capital Health",
+      "*Elective",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "OB/GYN - Capital Health",
+      "Pediatrics - Capital Health",
+      "OMM/Pain",
+      "Geriatrics - RM/Cap"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - RM/Cap",
+      "OMM/Pain",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "*Elective",
+      "Psychiatry - Capital Health",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "Pediatrics - Capital Health",
+      "OB/GYN - Capital Health"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - RM/Cap",
+      "OMM/Pain",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "*Elective",
+      "Psychiatry - Capital Health",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "Pediatrics - Capital Health",
+      "OB/GYN - Capital Health"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "Geriatrics - RM/Cap",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "Psychiatry - Capital Health",
+      "*Elective",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "OB/GYN - Capital Health",
+      "Pediatrics - Capital Health"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "Psychiatry - TPH",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "Geriatrics - RM/Cap",
+      "*Elective",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "OB/GYN - Capital Health",
+      "Pediatrics - Capital Health"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Capital Health",
+      "OB/GYN - Capital Health",
+      "Geriatrics - RM/Cap",
+      "OMM/Pain",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "*Elective",
+      "Psychiatry - Capital Health",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Capital Health",
+      "Pediatrics - Capital Health",
+      "OMM/Pain",
+      "Geriatrics - RM/Cap",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "Psychiatry - Capital Health",
+      "*Elective",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Capital Health",
+      "Pediatrics - Capital Health",
+      "OMM/Pain",
+      "Geriatrics - RM/Cap",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "Psychiatry - Capital Health",
+      "*Elective",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "Pediatrics - Capital Health",
+      "OB/GYN - Capital Health",
+      "Geriatrics - RM/Cap",
+      "OMM/Pain",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "*Elective",
+      "Psychiatry - Capital Health",
+      "Surgery - Capital Health",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "Pediatrics - Capital Health",
+      "OB/GYN - Capital Health",
+      "Geriatrics - RM/Cap",
+      "OMM/Pain",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "*Elective",
+      "Psychiatry - Capital Health",
+      "Surgery - Capital Health",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "OB/GYN - Capital Health",
+      "Pediatrics - Capital Health",
+      "OMM/Pain",
+      "Geriatrics - RM/Cap",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "Psychiatry - Capital Health",
+      "*Elective",
+      "Surgery - Capital Health",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "OB/GYN - Capital Health",
+      "Pediatrics - Capital Health",
+      "OMM/Pain",
+      "Geriatrics - RM/Cap",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "Psychiatry - Capital Health",
+      "*Elective",
+      "Surgery - Capital Health",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "Pediatrics - Capital Health",
+      "OB/GYN - Capital Health",
+      "Geriatrics - RM/Cap",
+      "OMM/Pain",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "*Elective",
+      "Psychiatry - Capital Health"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "Pediatrics - Capital Health",
+      "OB/GYN - Capital Health",
+      "Geriatrics - RM/Cap",
+      "OMM/Pain",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "*Elective",
+      "Psychiatry - Capital Health"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "OB/GYN - Capital Health",
+      "Pediatrics - Capital Health",
+      "OMM/Pain",
+      "Geriatrics - RM/Cap",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "Psychiatry - Capital Health",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "OB/GYN - Capital Health",
+      "Pediatrics - Capital Health",
+      "OMM/Pain",
+      "Geriatrics - RM/Cap",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "Psychiatry - Capital Health",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "OB/GYN - Capital Health",
+      "Geriatrics - RM/Cap",
+      "Pediatrics - Capital Health",
+      "Psychiatry - Capital Health",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "OMM/Pain",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Capital Health",
+      "Psychiatry - Capital Health",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "*Elective",
+      "OB/GYN - Capital Health",
+      "Geriatrics - RM/Cap",
+      "OMM/Pain",
+      "IM - Capital Health",
+      "IM - Capital Health"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Capital Health",
+      "Psychiatry - Capital Health",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "*Elective",
+      "OB/GYN - Capital Health",
+      "Geriatrics - RM/Cap",
+      "OMM/Pain",
+      "IM - Capital Health",
+      "IM - Capital Health"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Capital Health",
+      "OB/GYN - Capital Health",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "Pediatrics - Capital Health",
+      "*Elective",
+      "OMM/Pain",
+      "Geriatrics - RM/Cap",
+      "IM - Capital Health",
+      "IM - Capital Health"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Capital Health",
+      "Geriatrics - RM/Cap",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "*Elective",
+      "OB/GYN - Capital Health",
+      "OMM/Pain",
+      "Pediatrics - Capital Health",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - TPH",
+      "Geriatrics - RM/Cap",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "OB/GYN - Capital Health",
+      "Pediatrics - Capital Health",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "*Elective",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Capital Health",
+      "Pediatrics - Capital Health",
+      "Geriatrics - RM/Cap",
+      "OMM/Pain",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "Psychiatry - TPH",
+      "*Elective",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "OB/GYN - Capital Health",
+      "Pediatrics - Capital Health",
+      "OMM/Pain",
+      "Psychiatry - TPH",
+      "IM - Capital Health",
+      "IM - Capital Health",
+      "Geriatrics - RM/Cap",
+      "*Elective",
+      "Surgery - Capital Health",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - TPH",
+      "OB/GYN - Capital Health",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "Pediatrics - Capital Health",
+      "*Elective",
+      "OMM/Pain",
+      "Geriatrics - RM/Cap",
+      "IM - Capital Health",
+      "IM - Capital Health"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "Psychiatry - TPH",
+      "Pediatrics - Capital Health",
+      "Geriatrics - RM/Cap",
+      "FM - Capital Health",
+      "FM - Capital Health",
+      "Surgery - Capital Health",
+      "Surg/CSL",
+      "OB/GYN - Capital Health",
+      "*Elective",
+      "IM - Capital Health",
+      "IM - Capital Health"
+     ]
+    }
+   ]
+  },
+  "inspira": {
+   "label": "Inspira (26)",
+   "seats": 26,
+   "tracks": [
+    {
+     "travel": false,
+     "b": [
+      "IM - Inspira",
+      "IM - Inspira",
+      "*Elective",
+      "Psychiatry - Inspira",
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "Pediatrics - Inspira",
+      "OB/GYN - Inspira",
+      "Geriatrics - RM",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Inspira",
+      "IM - Inspira",
+      "*Elective",
+      "Psychiatry - Inspira",
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "Pediatrics - Inspira",
+      "OB/GYN - Inspira",
+      "Geriatrics - RM",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Inspira",
+      "IM - Inspira",
+      "Psychiatry - Inspira",
+      "*Elective",
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "OB/GYN - Inspira",
+      "Pediatrics - Inspira",
+      "OMM/Pain",
+      "Geriatrics - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Inspira",
+      "IM - Inspira",
+      "Psychiatry - Inspira",
+      "Geriatrics - RM",
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "OB/GYN - Inspira",
+      "Pediatrics - Inspira",
+      "OMM/Pain",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - Inspira",
+      "IM - Inspira",
+      "*Elective",
+      "Psychiatry - Inspira",
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "Pediatrics - Inspira",
+      "OB/GYN - Inspira"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - Inspira",
+      "IM - Inspira",
+      "*Elective",
+      "Psychiatry - Inspira",
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "Pediatrics - Inspira",
+      "OB/GYN - Inspira"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "IM - Inspira",
+      "IM - Inspira",
+      "Psychiatry - Inspira",
+      "*Elective",
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "OB/GYN - Inspira",
+      "Pediatrics - Inspira"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Inspira",
+      "OB/GYN - Inspira",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - Inspira",
+      "IM - Inspira",
+      "*Elective",
+      "Psychiatry - Inspira",
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Inspira",
+      "Pediatrics - Inspira",
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "IM - Inspira",
+      "IM - Inspira",
+      "Psychiatry - Inspira",
+      "*Elective",
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - RM",
+      "FM - RM",
+      "Pediatrics - Inspira",
+      "OB/GYN - Inspira",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - Inspira",
+      "IM - Inspira",
+      "*Elective",
+      "Psychiatry - Inspira",
+      "Surgery - Inspira",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - RM",
+      "FM - RM",
+      "Pediatrics - Inspira",
+      "OB/GYN - Inspira",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - Inspira",
+      "IM - Inspira",
+      "*Elective",
+      "Psychiatry - Inspira",
+      "Surgery - Inspira",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - RM",
+      "FM - RM",
+      "OB/GYN - Inspira",
+      "Pediatrics - Inspira",
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "IM - Inspira",
+      "IM - Inspira",
+      "Psychiatry - Inspira",
+      "*Elective",
+      "Surgery - Inspira",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - RM",
+      "FM - RM",
+      "OB/GYN - Inspira",
+      "Pediatrics - Inspira",
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "IM - Inspira",
+      "IM - Inspira",
+      "Psychiatry - Inspira",
+      "*Elective",
+      "Surgery - Inspira",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "Pediatrics - Inspira",
+      "OB/GYN - Inspira",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - Inspira",
+      "IM - Inspira",
+      "*Elective",
+      "Psychiatry - Inspira"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "Pediatrics - Inspira",
+      "OB/GYN - Inspira",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - Inspira",
+      "IM - Inspira",
+      "*Elective",
+      "Psychiatry - Inspira"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "OB/GYN - Inspira",
+      "Pediatrics - Inspira",
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "IM - Inspira",
+      "IM - Inspira",
+      "Psychiatry - Inspira",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "OB/GYN - Inspira",
+      "Pediatrics - Inspira",
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "IM - Inspira",
+      "IM - Inspira",
+      "Psychiatry - Ancora",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "Pediatrics - Inspira",
+      "Geriatrics - RM",
+      "OB/GYN - Inspira",
+      "OMM/Pain",
+      "IM - Inspira",
+      "IM - Inspira",
+      "Psychiatry - Inspira",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Inspira",
+      "Psychiatry - Inspira",
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "*Elective",
+      "OB/GYN - Inspira",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - Inspira",
+      "IM - Inspira"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Inspira",
+      "Psychiatry - Inspira",
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "*Elective",
+      "OB/GYN - Inspira",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - Inspira",
+      "IM - Inspira"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Inspira",
+      "OB/GYN - Inspira",
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "Pediatrics - Inspira",
+      "*Elective",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - Inspira",
+      "IM - Inspira"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Virtua",
+      "Pediatrics - Inspira",
+      "IM - Inspira",
+      "IM - Inspira",
+      "*Elective",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "OB/GYN - Inspira",
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Inspira",
+      "Geriatrics - RM",
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "IM - Inspira",
+      "IM - Inspira",
+      "OB/GYN - Inspira",
+      "Pediatrics - Inspira",
+      "OMM/Pain",
+      "*Elective",
+      "FM - RM",
+      "FM - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Inspira",
+      "Pediatrics - Inspira",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - Inspira",
+      "IM - Inspira",
+      "Psychiatry - Inspira",
+      "*Elective",
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Ancora",
+      "OB/GYN - Inspira",
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "FM - RM",
+      "FM - RM",
+      "Pediatrics - Inspira",
+      "*Elective",
+      "OMM/Pain",
+      "Geriatrics - RM",
+      "IM - Inspira",
+      "IM - Inspira"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "Psychiatry - Ancora",
+      "IM - Inspira",
+      "IM - Inspira",
+      "FM - RM",
+      "FM - RM",
+      "Surgery - Inspira",
+      "Surg/CSL",
+      "OB/GYN - Inspira",
+      "Geriatrics - RM",
+      "Pediatrics - Inspira",
+      "*Elective"
+     ]
+    }
+   ]
+  },
+  "atlantic": {
+   "label": "Atlantic Health (26)",
+   "seats": 26,
+   "tracks": [
+    {
+     "travel": false,
+     "b": [
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "*Elective",
+      "Psychiatry - Atlantic",
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "Pediatrics - Atlantic",
+      "OB/GYN - Atlantic",
+      "Geriatrics - Atlantic",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "*Elective",
+      "Psychiatry - Atlantic",
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "Pediatrics - Atlantic",
+      "OB/GYN - Atlantic",
+      "Geriatrics - Atlantic",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "Psychiatry - Atlantic",
+      "*Elective",
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "OB/GYN - Atlantic",
+      "Pediatrics - Atlantic",
+      "OMM/Pain",
+      "Geriatrics - Atlantic"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "Psychiatry - Atlantic",
+      "Geriatrics - Atlantic",
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "OB/GYN - Atlantic",
+      "Pediatrics - Atlantic",
+      "OMM/Pain",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - Atlantic",
+      "OMM/Pain",
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "*Elective",
+      "Psychiatry - Atlantic",
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "Pediatrics - Atlantic",
+      "OB/GYN - Atlantic"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - Atlantic",
+      "OMM/Pain",
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "*Elective",
+      "Psychiatry - Atlantic",
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "Pediatrics - Atlantic",
+      "OB/GYN - Atlantic"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "Psychiatry - Atlantic",
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "Geriatrics - Atlantic",
+      "*Elective",
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "OB/GYN - Atlantic",
+      "Pediatrics - Atlantic"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Atlantic",
+      "OB/GYN - Atlantic",
+      "Geriatrics - Atlantic",
+      "OMM/Pain",
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "*Elective",
+      "Psychiatry - Atlantic",
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Atlantic",
+      "Pediatrics - Atlantic",
+      "OMM/Pain",
+      "Geriatrics - Atlantic",
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "Psychiatry - Atlantic",
+      "*Elective",
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "Pediatrics - Atlantic",
+      "OB/GYN - Atlantic",
+      "Geriatrics - Atlantic",
+      "OMM/Pain",
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "*Elective",
+      "Psychiatry - Atlantic",
+      "Surgery - Atlantic",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "Pediatrics - Atlantic",
+      "OB/GYN - Atlantic",
+      "Geriatrics - Atlantic",
+      "OMM/Pain",
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "*Elective",
+      "Psychiatry - Atlantic",
+      "Surgery - Atlantic",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "OB/GYN - Atlantic",
+      "Pediatrics - Atlantic",
+      "OMM/Pain",
+      "Geriatrics - Atlantic",
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "Psychiatry - Atlantic",
+      "*Elective",
+      "Surgery - Atlantic",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "OB/GYN - Atlantic",
+      "Pediatrics - Atlantic",
+      "OMM/Pain",
+      "Geriatrics - Atlantic",
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "Psychiatry - Atlantic",
+      "*Elective",
+      "Surgery - Atlantic",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "Pediatrics - Atlantic",
+      "OB/GYN - Atlantic",
+      "Geriatrics - Atlantic",
+      "OMM/Pain",
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "*Elective",
+      "Psychiatry - Atlantic"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "Pediatrics - Atlantic",
+      "*Elective",
+      "Geriatrics - Atlantic",
+      "OMM/Pain",
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "OB/GYN - Atlantic",
+      "Psychiatry - Atlantic"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "OB/GYN - Atlantic",
+      "Pediatrics - Atlantic",
+      "OMM/Pain",
+      "Geriatrics - Atlantic",
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "Psychiatry - Atlantic",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "OB/GYN - Atlantic",
+      "Pediatrics - Atlantic",
+      "OMM/Pain",
+      "Geriatrics - Atlantic",
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "Psychiatry - Atlantic",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "Pediatrics - Atlantic",
+      "*Elective",
+      "OB/GYN - Atlantic",
+      "OMM/Pain",
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "Psychiatry - Atlantic",
+      "Geriatrics - Atlantic"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Atlantic",
+      "Psychiatry - Atlantic",
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "*Elective",
+      "OB/GYN - Atlantic",
+      "Geriatrics - Atlantic",
+      "OMM/Pain",
+      "IM - Atlantic",
+      "IM - Atlantic"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Atlantic",
+      "Psychiatry - Atlantic",
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "*Elective",
+      "OB/GYN - Atlantic",
+      "Geriatrics - Atlantic",
+      "OMM/Pain",
+      "IM - Atlantic",
+      "IM - Atlantic"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Atlantic",
+      "OB/GYN - Atlantic",
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "Pediatrics - Atlantic",
+      "*Elective",
+      "Geriatrics - Atlantic",
+      "OMM/Pain",
+      "IM - Atlantic",
+      "IM - Atlantic"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Atlantic",
+      "Geriatrics - Atlantic",
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "*Elective",
+      "OB/GYN - Atlantic",
+      "OMM/Pain",
+      "Pediatrics - Atlantic",
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Atlantic",
+      "Geriatrics - Atlantic",
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "OB/GYN - Atlantic",
+      "Pediatrics - Atlantic",
+      "OMM/Pain",
+      "*Elective",
+      "FM - Atlantic",
+      "FM - Atlantic"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Atlantic",
+      "Pediatrics - Atlantic",
+      "Geriatrics - Atlantic",
+      "OMM/Pain",
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "Psychiatry - Atlantic",
+      "*Elective",
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Atlantic",
+      "OB/GYN - Atlantic",
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "Pediatrics - Atlantic",
+      "*Elective",
+      "OMM/Pain",
+      "Geriatrics - Atlantic",
+      "IM - Atlantic",
+      "IM - Atlantic"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "Psychiatry - Atlantic",
+      "IM - Atlantic",
+      "IM - Atlantic",
+      "FM - Atlantic",
+      "FM - Atlantic",
+      "Surgery - Atlantic",
+      "Surg/CSL",
+      "OB/GYN - Atlantic",
+      "Geriatrics - Atlantic",
+      "*Elective",
+      "Pediatrics - Atlantic"
+     ]
+    }
+   ]
+  },
+  "ocean": {
+   "label": "Ocean (12)",
+   "seats": 12,
+   "tracks": [
+    {
+     "travel": false,
+     "b": [
+      "IM - Ocean",
+      "IM - Ocean",
+      "OMM/Pain",
+      "Psychiatry - Ocean",
+      "Surgery - Ocean",
+      "Surg/CSL",
+      "FM - Ocean",
+      "FM - Ocean",
+      "Pediatrics - Ocean",
+      "OB/GYN - Ocean",
+      "Geriatrics - Ocean",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Ocean",
+      "IM - Ocean",
+      "Psychiatry - Ocean",
+      "*Elective",
+      "Surgery - Ocean",
+      "Surg/CSL",
+      "FM - Ocean",
+      "FM - Ocean",
+      "OB/GYN - Ocean",
+      "Pediatrics - Ocean",
+      "OMM/Pain",
+      "Geriatrics - Ocean"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - Ocean",
+      "OMM/Pain",
+      "IM - Ocean",
+      "IM - Ocean",
+      "*Elective",
+      "Psychiatry - Ocean",
+      "Pediatrics - Ocean",
+      "OB/GYN - Ocean",
+      "FM - Ocean",
+      "FM - Ocean",
+      "Surgery - Ocean",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "Geriatrics - Ocean",
+      "IM - Ocean",
+      "IM - Ocean",
+      "Psychiatry - Ocean",
+      "*Elective",
+      "Surgery - Ocean",
+      "Surg/CSL",
+      "FM - Ocean",
+      "FM - Ocean",
+      "OB/GYN - Ocean",
+      "Pediatrics - Ocean"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Ocean",
+      "OB/GYN - Ocean",
+      "Geriatrics - Ocean",
+      "OMM/Pain",
+      "IM - Ocean",
+      "IM - Ocean",
+      "*Elective",
+      "Psychiatry - Ocean",
+      "Surgery - Ocean",
+      "Surg/CSL",
+      "FM - Ocean",
+      "FM - Ocean"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Ocean",
+      "Pediatrics - Ocean",
+      "OMM/Pain",
+      "Geriatrics - Ocean",
+      "IM - Ocean",
+      "IM - Ocean",
+      "Psychiatry - Ocean",
+      "*Elective",
+      "Surgery - Ocean",
+      "Surg/CSL",
+      "FM - Ocean",
+      "FM - Ocean"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Ocean",
+      "FM - Ocean",
+      "Pediatrics - Ocean",
+      "OB/GYN - Ocean",
+      "Geriatrics - Ocean",
+      "OMM/Pain",
+      "IM - Ocean",
+      "IM - Ocean",
+      "*Elective",
+      "Psychiatry - Ocean",
+      "Surgery - Ocean",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Ocean",
+      "FM - Ocean",
+      "OB/GYN - Ocean",
+      "Pediatrics - Ocean",
+      "OMM/Pain",
+      "Geriatrics - Ocean",
+      "Surgery - Ocean",
+      "Surg/CSL",
+      "Psychiatry - Ocean",
+      "*Elective",
+      "IM - Ocean",
+      "IM - Ocean"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Ocean",
+      "Surg/CSL",
+      "FM - Ocean",
+      "FM - Ocean",
+      "Pediatrics - Ocean",
+      "OB/GYN - Ocean",
+      "Geriatrics - Ocean",
+      "OMM/Pain",
+      "IM - Ocean",
+      "IM - Ocean",
+      "*Elective",
+      "Psychiatry - Ocean"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Ocean",
+      "Surg/CSL",
+      "FM - Ocean",
+      "FM - Ocean",
+      "OB/GYN - Ocean",
+      "Pediatrics - Ocean",
+      "OMM/Pain",
+      "Geriatrics - Ocean",
+      "IM - Ocean",
+      "IM - Ocean",
+      "Psychiatry - Ocean",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Ocean",
+      "Psychiatry - Ocean",
+      "Surgery - Ocean",
+      "Surg/CSL",
+      "FM - Ocean",
+      "FM - Ocean",
+      "*Elective",
+      "Pediatrics - Ocean",
+      "Geriatrics - Ocean",
+      "OMM/Pain",
+      "IM - Ocean",
+      "IM - Ocean"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Ocean",
+      "OB/GYN - Ocean",
+      "Surgery - Ocean",
+      "Surg/CSL",
+      "FM - Ocean",
+      "FM - Ocean",
+      "IM - Ocean",
+      "IM - Ocean",
+      "OMM/Pain",
+      "Geriatrics - Ocean",
+      "Pediatrics - Ocean",
+      "*Elective"
+     ]
+    }
+   ]
+  },
+  "southernocean": {
+   "label": "S. Ocean (6)",
+   "seats": 6,
+   "tracks": [
+    {
+     "travel": false,
+     "b": [
+      "IM - S. Ocean",
+      "IM - S. Ocean",
+      "*Elective",
+      "Psychiatry - Ocean",
+      "Surgery - S. Ocean",
+      "Surg/CSL",
+      "FM - S. Ocean",
+      "FM - S. Ocean",
+      "Pediatrics - S. Ocean",
+      "OB/GYN - S. Ocean",
+      "OMM/Pain",
+      "Geriatrics - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Ocean",
+      "Geriatrics - RM",
+      "IM - S. Ocean",
+      "IM - S. Ocean",
+      "OB/GYN - S. Ocean",
+      "OMM/Pain",
+      "Surgery - S. Ocean",
+      "Surg/CSL",
+      "FM - S. Ocean",
+      "FM - S. Ocean",
+      "Pediatrics - S. Ocean",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - S. Ocean",
+      "OB/GYN - S. Ocean",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - S. Ocean",
+      "IM - S. Ocean",
+      "*Elective",
+      "Psychiatry - Ocean",
+      "Surgery - S. Ocean",
+      "Surg/CSL",
+      "FM - S. Ocean",
+      "FM - S. Ocean"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - S. Ocean",
+      "Pediatrics - S. Ocean",
+      "Surgery - S. Ocean",
+      "Surg/CSL",
+      "FM - S. Ocean",
+      "FM - S. Ocean",
+      "Psychiatry - Ocean",
+      "*Elective",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - S. Ocean",
+      "IM - S. Ocean"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - S. Ocean",
+      "FM - S. Ocean",
+      "Pediatrics - S. Ocean",
+      "OB/GYN - S. Ocean",
+      "Geriatrics - RM",
+      "Psychiatry - Ocean",
+      "IM - S. Ocean",
+      "IM - S. Ocean",
+      "*Elective",
+      "OMM/Pain",
+      "Surgery - S. Ocean",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - S. Ocean",
+      "Surg/CSL",
+      "FM - S. Ocean",
+      "FM - S. Ocean",
+      "Pediatrics - S. Ocean",
+      "OB/GYN - S. Ocean",
+      "Geriatrics - RM",
+      "OMM/Pain",
+      "IM - S. Ocean",
+      "IM - S. Ocean",
+      "Psychiatry - Ocean",
+      "*Elective"
+     ]
+    }
+   ]
+  },
+  "tidal": {
+   "label": "Tidal (10)",
+   "seats": 10,
+   "tracks": [
+    {
+     "travel": false,
+     "b": [
+      "IM - Tidal",
+      "IM - Tidal",
+      "Psychiatry - Tidal",
+      "*Elective",
+      "Surgery - Tidal",
+      "Surg/CSL",
+      "FM - Tidal",
+      "FM - Tidal",
+      "OB/GYN - Tidal",
+      "Pediatrics - Tidal",
+      "OMM/Pain",
+      "Geriatrics - Tidal"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Tidal",
+      "Geriatrics - Tidal",
+      "Surgery - Tidal",
+      "Surg/CSL",
+      "FM - Tidal",
+      "FM - Tidal",
+      "Pediatrics - Tidal",
+      "OB/GYN - Tidal",
+      "OMM/Pain",
+      "*Elective",
+      "IM - Tidal",
+      "IM - Tidal"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Tidal",
+      "Surg/CSL",
+      "OB/GYN - Tidal",
+      "OMM/Pain",
+      "FM - Tidal",
+      "FM - Tidal",
+      "*Elective",
+      "Psychiatry - Tidal",
+      "IM - Tidal",
+      "IM - Tidal",
+      "Geriatrics - Tidal",
+      "Pediatrics - Tidal"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Tidal",
+      "FM - Tidal",
+      "Pediatrics - Tidal",
+      "OB/GYN - Tidal",
+      "Geriatrics - Tidal",
+      "OMM/Pain",
+      "IM - Tidal",
+      "IM - Tidal",
+      "*Elective",
+      "Psychiatry - Tidal",
+      "Surgery - Tidal",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - Tidal",
+      "IM - Tidal",
+      "Surgery - Tidal",
+      "Surg/CSL",
+      "OMM/Pain",
+      "Pediatrics - Tidal",
+      "OB/GYN - Tidal",
+      "*Elective",
+      "Psychiatry - Tidal",
+      "Geriatrics - Tidal",
+      "FM - Tidal",
+      "FM - Tidal"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - Tidal",
+      "FM - Tidal",
+      "Geriatrics - Tidal",
+      "*Elective",
+      "IM - Tidal",
+      "IM - Tidal",
+      "Psychiatry - Tidal",
+      "Pediatrics - Tidal",
+      "Surgery - Tidal",
+      "Surg/CSL",
+      "OB/GYN - Tidal",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Tidal",
+      "Psychiatry - Tidal",
+      "OMM/Pain",
+      "Geriatrics - Tidal",
+      "Pediatrics - Tidal",
+      "*Elective",
+      "FM - Tidal",
+      "FM - Tidal",
+      "Surgery - Tidal",
+      "Surg/CSL",
+      "IM - Tidal",
+      "IM - Tidal"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Tidal",
+      "Surg/CSL",
+      "*Elective",
+      "Pediatrics - Tidal",
+      "OB/GYN - Tidal",
+      "Geriatrics - Tidal",
+      "IM - Tidal",
+      "IM - Tidal",
+      "FM - Tidal",
+      "FM - Tidal",
+      "Psychiatry - Tidal",
+      "OMM/Pain"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - Tidal",
+      "OB/GYN - Tidal",
+      "FM - Tidal",
+      "FM - Tidal",
+      "Surgery - Tidal",
+      "Surg/CSL",
+      "Geriatrics - Tidal",
+      "OMM/Pain",
+      "IM - Tidal",
+      "IM - Tidal",
+      "*Elective",
+      "Psychiatry - Tidal"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - Tidal",
+      "Psychiatry - Tidal",
+      "IM - Tidal",
+      "IM - Tidal",
+      "*Elective",
+      "OMM/Pain",
+      "Surgery - Tidal",
+      "Surg/CSL",
+      "FM - Tidal",
+      "FM - Tidal",
+      "Pediatrics - Tidal",
+      "OB/GYN - Tidal"
+     ]
+    }
+   ]
+  },
+  "delaware": {
+   "label": "Delaware (10)",
+   "seats": 10,
+   "tracks": [
+    {
+     "travel": false,
+     "b": [
+      "IM - Christiana",
+      "IM - VAMC",
+      "OB/GYN - Christiana",
+      "Psychiatry - Christiana",
+      "Surgery - Christiana",
+      "Surg/CSL",
+      "FM - VAMC",
+      "FM - St. Francis",
+      "Pediatrics - RM",
+      "*Elective",
+      "OMM/Pain",
+      "Geriatrics - VAMC"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OMM/Pain",
+      "Geriatrics - VAMC",
+      "IM - Christiana",
+      "IM - VAMC",
+      "Pediatrics - RM",
+      "Psychiatry - Christiana",
+      "Surgery - Christiana",
+      "Surg/CSL",
+      "FM - VAMC",
+      "FM - VAMC",
+      "*Elective",
+      "OB/GYN - Christiana"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Pediatrics - RM",
+      "OB/GYN - Christiana",
+      "Geriatrics - VAMC",
+      "OMM/Pain",
+      "IM - VAMC",
+      "IM - Christiana",
+      "*Elective",
+      "Psychiatry - Christiana",
+      "Surgery - Christiana",
+      "Surg/CSL",
+      "FM - VAMC",
+      "FM - VAMC"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "OB/GYN - Christiana",
+      "Psychiatry - Christiana",
+      "Surgery - Christiana",
+      "Surg/CSL",
+      "FM - VAMC",
+      "FM - VAMC",
+      "Pediatrics - RM",
+      "*Elective",
+      "Geriatrics - VAMC",
+      "OMM/Pain",
+      "IM - Christiana",
+      "IM - VAMC"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "FM - St. Francis",
+      "FM - VAMC",
+      "OMM/Pain",
+      "Geriatrics - VAMC",
+      "OB/GYN - Christiana",
+      "Pediatrics - RM",
+      "IM - Christiana",
+      "IM - VAMC",
+      "*Elective",
+      "Psychiatry - Christiana",
+      "Surgery - Christiana",
+      "Surg/CSL"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Christiana",
+      "Surg/CSL",
+      "FM - VAMC",
+      "FM - St. Francis",
+      "Pediatrics - RM",
+      "OMM/Pain",
+      "IM - VAMC",
+      "IM - Christiana",
+      "OB/GYN - Christiana",
+      "Geriatrics - VAMC",
+      "*Elective",
+      "Psychiatry - Christiana"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Surgery - Christiana",
+      "Surg/CSL",
+      "Pediatrics - RM",
+      "OB/GYN - Christiana",
+      "FM - RM",
+      "FM - RM",
+      "Psychiatry - Christiana",
+      "Geriatrics - VAMC",
+      "IM - Christiana",
+      "IM - VAMC",
+      "OMM/Pain",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Geriatrics - VAMC",
+      "OMM/Pain",
+      "Surgery - Christiana",
+      "Surg/CSL",
+      "IM - Christiana",
+      "IM - VAMC",
+      "OB/GYN - Christiana",
+      "Pediatrics - RM",
+      "FM - RM",
+      "FM - RM",
+      "Psychiatry - Christiana",
+      "*Elective"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "IM - VAMC",
+      "IM - Christiana",
+      "FM - RM",
+      "FM - RM",
+      "Psychiatry - Christiana",
+      "*Elective",
+      "OMM/Pain",
+      "OB/GYN - Christiana",
+      "Surgery - Christiana",
+      "Surg/CSL",
+      "Geriatrics - VAMC",
+      "Pediatrics - RM"
+     ]
+    },
+    {
+     "travel": false,
+     "b": [
+      "Psychiatry - Christiana",
+      "Pediatrics - RM",
+      "IM - VAMC",
+      "IM - Christiana",
+      "*Elective",
+      "Geriatrics - VAMC",
+      "FM - RM",
+      "FM - RM",
+      "OMM/Pain",
+      "OB/GYN - Christiana",
+      "Surgery - Christiana",
+      "Surg/CSL"
+     ]
+    }
+   ]
+  }
+ }
+}

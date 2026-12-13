@@ -98,5 +98,16 @@ assert tpl.count("/*SITES*/[]") == 1
 out = tpl.replace("/*SITES*/[]", js)
 assert out.count("/*GEO*/{}") == 1
 out = out.replace("/*GEO*/{}", json.dumps(GEO, separators=(",", ":")))
+# draft track schedules, with repeated cell text stored once
+T = json.loads((data_dir / "tracks.json").read_text(encoding="utf-8"))
+strings, idx = [], {}
+def sid(v):
+    if v not in idx:
+        idx[v] = len(strings); strings.append(v)
+    return idx[v]
+TR = {"blocks": T["blocks"], "breaks": list(T["breaks"].values()), "strings": strings,
+      "groups": {k: {"t": [[1 if t["travel"] else 0, [sid(v) for v in t["b"]]] for t in g["tracks"]]} for k, g in T["groups"].items()}}
+assert out.count("/*TRACKS*/{}") == 1
+out = out.replace("/*TRACKS*/{}", json.dumps(TR, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c"))
 (ROOT / "index.html").write_text(out, encoding="utf-8")
 print(f"index.html {len(out.encode())/1024:.0f} KB, {len(sites)} sites")
