@@ -130,7 +130,13 @@ ol.pins small{display:block;color:var(--grey);font-size:13px}
 ol.pins li.hl .d{box-shadow:0 0 0 3px #1e6fff}
 ol.pins li.hl{color:var(--ink);font-weight:600}
 .locs .clhint{font-size:13px;color:var(--grey);margin:-2px 0 6px}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.card{position:relative}
+.newtag{position:absolute;top:10px;left:10px;z-index:2;background:var(--red);color:#fff;font-weight:800;font-stretch:112%;font-size:15px;padding:4px 12px}
+.card.fresh{animation:flash 1.4s ease-out}
+@keyframes flash{0%{box-shadow:0 0 0 6px var(--red)}100%{box-shadow:0 0 0 0 rgba(228,0,43,0)}}
+.picked{margin:-8px 0 14px;font-weight:700;font-size:16px}
+.picked b{color:var(--redink);margin-right:4px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
@@ -242,10 +248,12 @@ function saveNote(id){ saveLocal(); saveDoc("note-"+id, {pros:N[id]?.pros||"", c
 function status(t){ $("save").textContent = t; }
 
 /* ---------- sorting ---------- */
+let lastPick = null, justPicked = false;
 function pick(curWins){
   if(S.cur==null) return;
   S.hist.push(core()); if(S.hist.length>200) S.hist.shift();
   const mid = (S.lo+S.hi)>>1;
+  lastPick = curWins ? [S.cur, S.sorted[mid]] : [S.sorted[mid], S.cur]; justPicked = true;
   if(curWins) S.hi = mid; else S.lo = mid+1;
   S.n++;
   if(S.lo>=S.hi){ S.sorted.splice(S.lo,0,S.cur); S.cur=null; advance(); }
@@ -253,7 +261,7 @@ function pick(curWins){
 }
 function undo(){
   const prev = S.hist.pop(); if(!prev) return;
-  S = {...prev, hist:S.hist}; saveRank(); render();
+  S = {...prev, hist:S.hist}; lastPick = null; justPicked = false; saveRank(); render();
 }
 function left(){
   let t = 0;
@@ -287,7 +295,8 @@ function card(s, opts={}){
   const li = a => a.length ? `<ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="muted">None listed.</p>`;
   const n = N[s.id]||{};
   const uid = (opts.key||"x")+"-"+s.id;
-  return `<article class="card" data-id="${esc(s.id)}">
+  return `<article class="card${opts.fresh?" fresh":""}" data-id="${esc(s.id)}">
+    ${opts.fresh?`<span class="newtag">New</span>`:""}
     ${s.photo?`<img src="${s.photo}" alt="${esc(s.name)}">`:""}
     <div class="cb">
       <div class="reg">${esc(s.region)}</div>
@@ -349,16 +358,27 @@ function renderCompare(){
     box.innerHTML = `<div class="done"><div class="q">Your ranking is complete.</div>
       <p class="hint">Look it over, nudge anything with the arrows, or send one site back through comparisons.</p>
       <div><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="#ranking">See my ranking</a></div></div>`;
+    box.dataset.pair = "";
+    if(justPicked){ justPicked = false; toTop(box); }
     return;
   }
   const a = byId[S.cur], b = byId[S.sorted[(S.lo+S.hi)>>1]];
   if(box.dataset.pair === a.id+"|"+b.id) return; // keep focus in notes
+  const prev = (box.dataset.pair||"").split("|");
   box.dataset.pair = a.id+"|"+b.id;
-  requestAnimationFrame(()=>{ const d=$("duel"); if(d) d.scrollLeft=0; });
+  // after a pick, the card that changed is the new option (both change when the next site starts)
+  const newIdx = justPicked ? (prev[0]===a.id ? 1 : 0) : -1;
+  justPicked = false;
+  requestAnimationFrame(()=>{
+    const d = $("duel"); if(!d) return;
+    if(newIdx>=0 && matchMedia("(max-width:820px)").matches){ toTop(box); goCard(newIdx); }
+    else d.scrollLeft = 0;
+  });
   box.innerHTML = `<p class="q">Where would you rather spend third year?</p>
     <p class="hint">Write pros and cons on either card as you think it through. Keys: ← left, → right, U undo.</p>
+    ${lastPick?`<p class="picked" role="status"><b>✓</b> You picked ${esc(byId[lastPick[0]].short)} over ${esc(byId[lastPick[1]].short)}</p>`:""}
     <div class="swap"><button type="button" data-go="0" aria-current="true">← ${esc(a.short)}</button><b>vs</b><button type="button" data-go="1" aria-current="false">${esc(b.short)} →</button></div>
-    <div class="duel" id="duel">${card(a,{pick:"a",pickLabel:"Choose "+a.short,key:"duel"})}<div class="vs">vs</div>${card(b,{pick:"b",pickLabel:"Choose "+b.short,key:"duel"})}</div>`;
+    <div class="duel" id="duel">${card(a,{pick:"a",pickLabel:"Choose "+a.short,key:"duel",fresh:newIdx===0})}<div class="vs">vs</div>${card(b,{pick:"b",pickLabel:"Choose "+b.short,key:"duel",fresh:newIdx===1})}</div>`;
 }
 
 function pcList(t){ const a = lines(t); return a.length?`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:`<span class="muted">—</span>`; }
@@ -414,6 +434,10 @@ function toggleSel(c){ const card = c.closest(".card"); card.dataset.sel = card.
 document.addEventListener("keydown", e => { const c = e.target.closest?.(".cl[data-c]"); if(c && (e.key==="Enter"||e.key===" ")){ e.preventDefault(); toggleSel(c); } });
 
 /* mobile: swipeable side-by-side cards */
+function toTop(el){
+  const y = el.getBoundingClientRect().top + scrollY - 8;
+  if(y < scrollY) scrollTo({top: y, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+}
 function goCard(i){
   const d = $("duel"); if(!d) return;
   const c = d.querySelectorAll(":scope > .card")[i]; if(!c) return;
@@ -448,7 +472,7 @@ let armed = 0;
 $("restart").addEventListener("click", e => {
   if(!armed){ armed = setTimeout(()=>{ armed=0; e.target.textContent="Start over"; }, 4000); e.target.textContent="Click again to erase picks (notes stay)"; return; }
   clearTimeout(armed); armed=0; e.target.textContent="Start over";
-  S = fresh(); advance(); saveRank(); $("duelbox").dataset.pair=""; render();
+  S = fresh(); advance(); lastPick = null; saveRank(); $("duelbox").dataset.pair=""; render();
 });
 document.addEventListener("keydown", e => {
   if(view()!=="compare" || /TEXTAREA|INPUT/.test(document.activeElement?.tagName)) return;
