@@ -28,3 +28,6 @@ python tools/build.py
 
 Site details come from the Rowan-Virtua SOM Class of 2029 Hospital Request Process Prezi (Dec 2026).
 Confirm anything important with Clinical Education.
+
+
+https://ryiock.github.io/clerkship-ranker/#compare
