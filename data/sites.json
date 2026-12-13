@@ -1,0 +1,1286 @@
+{
+  "source": "Rowan-Virtua SOM — Class of 2029 Hospital Request Process (Prezi by Michele Tartaglia, Dec 7 2026)",
+  "contact": "SOMClinicalEducation@rowan.edu",
+  "how_to": [
+    "The Prezi introduces each hospital system where third-year clerkships can be done, and gives supplemental information to inform your hospital rank list.",
+    "Review each hospital's information and location, the electives it offers and the residencies it has, then use that to build your list. The higher you rank a hospital, the more you want to spend your third year there."
+  ],
+  "key_links": [
+    [
+      "2026 Hospital/Track Request Process FAQs",
+      "https://docs.google.com/document/d/1uqkEm9ZM_-SoptbkWOqirRgKsxvXDbw7jCTLqoV40Ig/edit?usp=drive_link"
+    ],
+    [
+      "Full explanation of the request process (email, PDF)",
+      "https://docs.google.com/document/d/14AMUPNxxF6lB515olmS2F7hx3RZBz3plREY1PgyCCsA/edit?usp=sharing"
+    ],
+    [
+      "Special Considerations Request (Qualtrics)",
+      "https://rowan.co1.qualtrics.com/jfe/form/SV_8H5rqbJfdzbPJie"
+    ],
+    [
+      "Questions for the Clin Ed Town Hall (Google Sheet)",
+      "https://docs.google.com/spreadsheets/d/15ku6SgMzTCUW9nEfssIfVGPHNqL0VPPFC4MKQwAZhv4/edit?usp=drive_link"
+    ],
+    [
+      "Full DRAFT track schedule",
+      "https://drive.google.com/file/d/1pCsRCh2YfUi_WdLjX-AcAN9NAIdEriwY/view?usp=drive_link"
+    ],
+    [
+      "Map of hospitals (slides)",
+      "https://docs.google.com/presentation/d/1aiL_ZgS3oO7lkWBHtGSdBrvzNL7eVhn2/edit?usp=drive_link"
+    ]
+  ],
+  "track_note": "The draft track schedule is an EXAMPLE of what the final schedule will look like. It is likely very close to the final product, but minor changes may be made; tracks are assigned in March.",
+  "clerkships": [
+    "FM",
+    "IM",
+    "Surg",
+    "OB/GYN",
+    "Peds",
+    "Psych",
+    "Geri",
+    "CSL",
+    "OMM/Rehab"
+  ],
+  "legend": {
+    "Y": "Done on site",
+    "P": "Partly on site / some students go elsewhere",
+    "O": "Done at another partner site",
+    "R": "Return to Rowan-Virtua SOM",
+    "V": "Varies by individual track"
+  },
+  "sites": [
+    {
+      "id": "atlantic-newton",
+      "name": "Atlantic Health — Newton",
+      "region": "North Jersey",
+      "location": "Newton & Hackettstown Medical Centers, plus Morristown & Overlook",
+      "students": "26",
+      "photo": "497c53f032504bf98cb3392b382b1a99.jpg",
+      "matrix": {
+        "FM": "Y",
+        "IM": "Y",
+        "Surg": "Y",
+        "OB/GYN": "Y",
+        "Peds": "Y",
+        "Psych": "Y",
+        "Geri": "Y",
+        "CSL": "Y",
+        "OMM/Rehab": "P"
+      },
+      "highlights": [
+        "Newton + Hackettstown + Morristown + Overlook",
+        "Morristown ranked #1 hospital in NJ",
+        "Nearly everything done on site"
+      ],
+      "general": [
+        "This Atlantic campus option is based at Newton Medical Center (Newton/Sparta) and Hackettstown Medical Center, with rotations also at Morristown and Overlook Medical Centers.",
+        "Morristown Medical Center has consistently been ranked the #1 hospital in New Jersey and is the centerpiece of the expanded Atlantic Health hub. All Atlantic students do one or more rotations at Morristown.",
+        "The Undergraduate Medical Education team offers career counseling sessions, fourth-year planning meetings, and numerous research opportunities.",
+        "Rotations, electives and residencies on this page are for the Atlantic Health hub as a whole; the presentation doesn't break them down by campus."
+      ],
+      "rotations": "FM, Geri, IM, OB/GYN, Peds, Psych, Surg, OMM, CSL, elective",
+      "rotation_notes": [],
+      "electives": [
+        "Pediatric Genetics — 4 wks (after 3rd-year Peds)",
+        "Otolaryngology / Head & Neck Surgery — 4 wks (after 3rd-year Surgery)",
+        "Orthopedic Trauma Surgery — 4 wks (after Surgery)",
+        "Orthopedic Sarcoma Surgery — 4 wks (after Surgery)",
+        "Diagnostic Radiology — 4 wks (Morristown or Overlook)",
+        "Anesthesiology — 2 or 4 wks TBD (after Surgery)",
+        "Cardiology / CCU — 4 wks (best after IM)",
+        "Nephrology inpatient — 2 wks",
+        "Hematology/Oncology inpatient — 2 wks"
+      ],
+      "return_to_rowan": "The Rehab portion of OMM/Rehab only",
+      "residencies": [
+        "Diagnostic Radiology",
+        "Emergency Medicine (Morristown)",
+        "Family Medicine (Morristown)",
+        "Family Medicine (Overlook)",
+        "Internal Medicine (Morristown)",
+        "Internal Medicine (Overlook)",
+        "OB/GYN (Morristown & Overlook)",
+        "Orthopedic Surgery (Morristown)",
+        "Pediatrics (Morristown)",
+        "Pediatric EM",
+        "Pediatric Surgery",
+        "General Surgery (Morristown)"
+      ],
+      "fellowships": [
+        "Critical Care Medicine",
+        "Female Pelvic Medicine & Reconstructive Surgery",
+        "Emergency Ultrasound",
+        "Geriatrics",
+        "Gastroenterology",
+        "Hematology & Oncology",
+        "Interventional Cardiology",
+        "Neonatal-Perinatal Medicine",
+        "OMM (Osteopathic Neuromusculoskeletal Medicine)",
+        "Rheumatology",
+        "Sports Medicine",
+        "Cardiovascular Disease",
+        "Hypertrophic Cardiomyopathy & Sports Cardiology"
+      ],
+      "quotes": [
+        [
+          "Large variety of opportunities to get involved and well-established, known hospital in the state. Attendings and residents are friendly and want to teach.",
+          ""
+        ],
+        [
+          "Parking free in garage. Some rotations offer meal card for nights/call/etc. Housing can be expensive in the area. Days are longer compared to other hub sites, but gain a lot of experience.",
+          ""
+        ]
+      ],
+      "links": [
+        [
+          "Medical student programs",
+          "https://www.atlantichealth.org/professionals-medical-education/medical-students.html"
+        ],
+        [
+          "Residencies & fellowships",
+          "https://www.atlantichealth.org/professionals-medical-education/residencies-fellowships.html"
+        ],
+        [
+          "Hospital locations",
+          "https://www.atlantichealth.org/locations/hospitals"
+        ]
+      ],
+      "short": "Atlantic – Newton",
+      "students_label": "students across all 3 Atlantic campuses"
+    },
+    {
+      "id": "atlantic-chilton",
+      "name": "Atlantic Health — Chilton",
+      "region": "North Jersey",
+      "location": "Chilton Medical Center (Pompton Plains), plus Morristown & Overlook",
+      "students": "26",
+      "photo": "4bf64a940bab4c988f505261d42bca4e.jpg",
+      "matrix": {
+        "FM": "Y",
+        "IM": "Y",
+        "Surg": "Y",
+        "OB/GYN": "Y",
+        "Peds": "Y",
+        "Psych": "Y",
+        "Geri": "Y",
+        "CSL": "Y",
+        "OMM/Rehab": "P"
+      },
+      "highlights": [
+        "Chilton + Morristown + Overlook",
+        "Morristown ranked #1 hospital in NJ",
+        "Nearly everything done on site"
+      ],
+      "general": [
+        "This Atlantic campus option is based at Chilton Medical Center, with rotations also at Morristown and Overlook Medical Centers.",
+        "Morristown Medical Center has consistently been ranked the #1 hospital in New Jersey and is the centerpiece of the expanded Atlantic Health hub. All Atlantic students do one or more rotations at Morristown.",
+        "The Undergraduate Medical Education team offers career counseling sessions, fourth-year planning meetings, and numerous research opportunities.",
+        "Rotations, electives and residencies on this page are for the Atlantic Health hub as a whole; the presentation doesn't break them down by campus."
+      ],
+      "rotations": "FM, Geri, IM, OB/GYN, Peds, Psych, Surg, OMM, CSL, elective",
+      "rotation_notes": [],
+      "electives": [
+        "Pediatric Genetics — 4 wks (after 3rd-year Peds)",
+        "Otolaryngology / Head & Neck Surgery — 4 wks (after 3rd-year Surgery)",
+        "Orthopedic Trauma Surgery — 4 wks (after Surgery)",
+        "Orthopedic Sarcoma Surgery — 4 wks (after Surgery)",
+        "Diagnostic Radiology — 4 wks (Morristown or Overlook)",
+        "Anesthesiology — 2 or 4 wks TBD (after Surgery)",
+        "Cardiology / CCU — 4 wks (best after IM)",
+        "Nephrology inpatient — 2 wks",
+        "Hematology/Oncology inpatient — 2 wks"
+      ],
+      "return_to_rowan": "The Rehab portion of OMM/Rehab only",
+      "residencies": [
+        "Diagnostic Radiology",
+        "Emergency Medicine (Morristown)",
+        "Family Medicine (Morristown)",
+        "Family Medicine (Overlook)",
+        "Internal Medicine (Morristown)",
+        "Internal Medicine (Overlook)",
+        "OB/GYN (Morristown & Overlook)",
+        "Orthopedic Surgery (Morristown)",
+        "Pediatrics (Morristown)",
+        "Pediatric EM",
+        "Pediatric Surgery",
+        "General Surgery (Morristown)"
+      ],
+      "fellowships": [
+        "Critical Care Medicine",
+        "Female Pelvic Medicine & Reconstructive Surgery",
+        "Emergency Ultrasound",
+        "Geriatrics",
+        "Gastroenterology",
+        "Hematology & Oncology",
+        "Interventional Cardiology",
+        "Neonatal-Perinatal Medicine",
+        "OMM (Osteopathic Neuromusculoskeletal Medicine)",
+        "Rheumatology",
+        "Sports Medicine",
+        "Cardiovascular Disease",
+        "Hypertrophic Cardiomyopathy & Sports Cardiology"
+      ],
+      "quotes": [
+        [
+          "Large variety of opportunities to get involved and well-established, known hospital in the state. Attendings and residents are friendly and want to teach.",
+          ""
+        ],
+        [
+          "Parking free in garage. Some rotations offer meal card for nights/call/etc. Housing can be expensive in the area. Days are longer compared to other hub sites, but gain a lot of experience.",
+          ""
+        ]
+      ],
+      "links": [
+        [
+          "Medical student programs",
+          "https://www.atlantichealth.org/professionals-medical-education/medical-students.html"
+        ],
+        [
+          "Residencies & fellowships",
+          "https://www.atlantichealth.org/professionals-medical-education/residencies-fellowships.html"
+        ],
+        [
+          "Hospital locations",
+          "https://www.atlantichealth.org/locations/hospitals"
+        ]
+      ],
+      "short": "Atlantic – Chilton",
+      "students_label": "students across all 3 Atlantic campuses"
+    },
+    {
+      "id": "atlantic-centrastate",
+      "name": "Atlantic Health — CentraState",
+      "region": "Central Jersey",
+      "location": "CentraState Medical Center (Freehold), plus Morristown & Overlook",
+      "students": "26",
+      "photo": "a7533f6b78a54dbb82ab4d8c3695abb7.jpg",
+      "matrix": {
+        "FM": "Y",
+        "IM": "Y",
+        "Surg": "Y",
+        "OB/GYN": "Y",
+        "Peds": "Y",
+        "Psych": "Y",
+        "Geri": "Y",
+        "CSL": "Y",
+        "OMM/Rehab": "P"
+      },
+      "highlights": [
+        "CentraState + Morristown + Overlook",
+        "Morristown ranked #1 hospital in NJ",
+        "Nearly everything done on site"
+      ],
+      "general": [
+        "This Atlantic campus option is based at CentraState Medical Center in Freehold, with rotations also at Morristown and Overlook Medical Centers.",
+        "Morristown Medical Center has consistently been ranked the #1 hospital in New Jersey and is the centerpiece of the expanded Atlantic Health hub. All Atlantic students do one or more rotations at Morristown.",
+        "The Undergraduate Medical Education team offers career counseling sessions, fourth-year planning meetings, and numerous research opportunities.",
+        "Rotations, electives and residencies on this page are for the Atlantic Health hub as a whole; the presentation doesn't break them down by campus."
+      ],
+      "rotations": "FM, Geri, IM, OB/GYN, Peds, Psych, Surg, OMM, CSL, elective",
+      "rotation_notes": [],
+      "electives": [
+        "Pediatric Genetics — 4 wks (after 3rd-year Peds)",
+        "Otolaryngology / Head & Neck Surgery — 4 wks (after 3rd-year Surgery)",
+        "Orthopedic Trauma Surgery — 4 wks (after Surgery)",
+        "Orthopedic Sarcoma Surgery — 4 wks (after Surgery)",
+        "Diagnostic Radiology — 4 wks (Morristown or Overlook)",
+        "Anesthesiology — 2 or 4 wks TBD (after Surgery)",
+        "Cardiology / CCU — 4 wks (best after IM)",
+        "Nephrology inpatient — 2 wks",
+        "Hematology/Oncology inpatient — 2 wks"
+      ],
+      "return_to_rowan": "The Rehab portion of OMM/Rehab only",
+      "residencies": [
+        "Diagnostic Radiology",
+        "Emergency Medicine (Morristown)",
+        "Family Medicine (Morristown)",
+        "Family Medicine (Overlook)",
+        "Internal Medicine (Morristown)",
+        "Internal Medicine (Overlook)",
+        "OB/GYN (Morristown & Overlook)",
+        "Orthopedic Surgery (Morristown)",
+        "Pediatrics (Morristown)",
+        "Pediatric EM",
+        "Pediatric Surgery",
+        "General Surgery (Morristown)"
+      ],
+      "fellowships": [
+        "Critical Care Medicine",
+        "Female Pelvic Medicine & Reconstructive Surgery",
+        "Emergency Ultrasound",
+        "Geriatrics",
+        "Gastroenterology",
+        "Hematology & Oncology",
+        "Interventional Cardiology",
+        "Neonatal-Perinatal Medicine",
+        "OMM (Osteopathic Neuromusculoskeletal Medicine)",
+        "Rheumatology",
+        "Sports Medicine",
+        "Cardiovascular Disease",
+        "Hypertrophic Cardiomyopathy & Sports Cardiology"
+      ],
+      "quotes": [
+        [
+          "Large variety of opportunities to get involved and well-established, known hospital in the state. Attendings and residents are friendly and want to teach.",
+          ""
+        ],
+        [
+          "Parking free in garage. Some rotations offer meal card for nights/call/etc. Housing can be expensive in the area. Days are longer compared to other hub sites, but gain a lot of experience.",
+          ""
+        ]
+      ],
+      "links": [
+        [
+          "Medical student programs",
+          "https://www.atlantichealth.org/professionals-medical-education/medical-students.html"
+        ],
+        [
+          "Residencies & fellowships",
+          "https://www.atlantichealth.org/professionals-medical-education/residencies-fellowships.html"
+        ],
+        [
+          "Hospital locations",
+          "https://www.atlantichealth.org/locations/hospitals"
+        ]
+      ],
+      "short": "Atlantic – CentraState",
+      "students_label": "students across all 3 Atlantic campuses"
+    },
+    {
+      "id": "hudson",
+      "name": "Hudson Regional Health",
+      "region": "North Jersey",
+      "location": "Bayonne, Hoboken & Secaucus, NJ",
+      "students": "20",
+      "photo": "134d8312fb514ac5bd319a81f7548a29.jpg",
+      "photo_crop": 0.66,
+      "matrix": {
+        "FM": "P",
+        "IM": "P",
+        "Surg": "Y",
+        "OB/GYN": "Y",
+        "Peds": "O",
+        "Psych": "P",
+        "Geri": "Y",
+        "CSL": "R",
+        "OMM/Rehab": "R"
+      },
+      "highlights": [
+        "“Feels like family” — site director Dr. T",
+        "Growing system: new residencies coming",
+        "Peds at Holy Name / Rowan Medicine"
+      ],
+      "general": [
+        "There are few hospital sites that make you feel more like family than Hudson. Dr. Tsompanidis (“Dr. T”) is the site director and personally takes you under his wing to ensure you learn everything you can during your clerkship year.",
+        "After Christ Hospital in Jersey City closed, Hudson Regional stepped up to support Bayonne and Hoboken financially and educationally: Bayonne has been renovated, surgical volumes have increased across the system, Hoboken has opened its doors to students for numerous rotations, the Christ Family Medicine residency relocated to Secaucus, and Hudson is working toward anesthesia and orthopedic surgery residencies."
+      ],
+      "rotations": "Elective, FM*, IM*, Psych*, OB/GYN, Gen Surg, Geri",
+      "rotation_notes": [
+        "Peds is done at Holy Name and Rowan Medicine",
+        "Some students on FM may be assigned to Atlantic Health",
+        "Some students on IM will go to Englewood Hospital",
+        "Some students on Psych will go to Greystone Psychiatric Hospital"
+      ],
+      "electives": [
+        "Orthopaedic Surgery",
+        "Anesthesiology"
+      ],
+      "return_to_rowan": "OMM/Rehab, Peds, and possibly CSL (some North Jersey CSL sites available, not guaranteed)",
+      "residencies": [
+        "Bayonne: General Surgery",
+        "Bayonne: Orthopedic Surgery",
+        "Bayonne: Internal Medicine",
+        "Bayonne: Transitional Year",
+        "Hoboken: Family Medicine",
+        "Hoboken: Podiatry",
+        "Secaucus: Family Medicine"
+      ],
+      "fellowships": [
+        "Bayonne: Gastroenterology"
+      ],
+      "quotes": [
+        [
+          "This was the most educational and valuable rotation that I have had. I would not change anything about how it was run.",
+          "Class of 2028"
+        ],
+        [
+          "I felt like I got an amazing learning experience and had many opportunities for bedside education.",
+          "Class of 2028"
+        ]
+      ],
+      "links": [
+        [
+          "Hudson Regional Hospital",
+          "https://www.hudsonregionalhospital.com/"
+        ],
+        [
+          "Medical education",
+          "https://www.hudsonregionalhospital.com/medical-education/"
+        ]
+      ]
+    },
+    {
+      "id": "holyname",
+      "name": "Holy Name Medical Center",
+      "region": "North Jersey",
+      "location": "Teaneck, NJ",
+      "students": "32",
+      "photo": "8923f405331b4f5bb05f715c05d799bd.jpg",
+      "matrix": {
+        "FM": "Y",
+        "IM": "P",
+        "Surg": "Y",
+        "OB/GYN": "Y",
+        "Peds": "Y",
+        "Psych": "P",
+        "Geri": "P",
+        "CSL": "R",
+        "OMM/Rehab": "R"
+      },
+      "highlights": [
+        "World-renowned MS center",
+        "Brand-new residencies (2025)",
+        "More direct attending contact"
+      ],
+      "general": [
+        "Rowan-Virtua is Holy Name's first medical school partner; Holy Name took its first full cohort of clerkship students in 2024.",
+        "A state-of-the-art 361-bed medical center with an extremely technologically advanced ICU and world-renowned specialty care in neurology and Multiple Sclerosis.",
+        "Also offers a residential hospice center, Villa Marie Claire (Saddle River, NJ), with fellowship-trained hospice and palliative care physicians.",
+        "Opened new residency programs in Internal Medicine, Family Medicine and General Surgery (July 2025) and OB/GYN (October 2025), with plans for more programs and fellowships. Also: a sister hospital in Haiti and research opportunities."
+      ],
+      "rotations": "FM, IM*, Gen Surg, Geri*, Peds, OB/GYN, Psych*, Elective",
+      "rotation_notes": [
+        "Some students on IM will go to Englewood Hospital (11 min from Holy Name)",
+        "Some students on Psych will go to Greystone Psychiatric Hospital",
+        "Some students on Geri will return to RowanSOM"
+      ],
+      "electives": [
+        "Neuro (world-renowned MS center & inpatient unit) and Cardiology — scheduled with the Manager of Medical Affairs",
+        "Gastro, ID, Derm, OB/GYN, Surgery, Anesthesia — coordinated with Specialty Staff"
+      ],
+      "return_to_rowan": "OMM/Rehab and CSL (some students also for Geri)",
+      "residencies": [
+        "General Surgery",
+        "Internal Medicine",
+        "Family Medicine",
+        "Obstetrics & Gynecology"
+      ],
+      "fellowships": [],
+      "quotes": [
+        [
+          "I wanted to let you know how incredible of an experience I had at Holy Name. More like Holy Cow it was awesome!! Dr. Kondumudi and her staff were so kind and welcoming and got me on boarded so easily.",
+          ""
+        ],
+        [
+          "More direct contact with attendings due to it being a new program.",
+          "Class of 2028"
+        ],
+        [
+          "Excellent, teaching during and post patient encounters was productive and professional.",
+          "Class of 2028"
+        ],
+        [
+          "Attending physician willingness to teach and enthusiasm to get students involved.",
+          "Class of 2028"
+        ]
+      ],
+      "links": [
+        [
+          "Holy Name",
+          "https://www.holyname.org/"
+        ],
+        [
+          "GME programs",
+          "https://www.holyname.org/gme/"
+        ],
+        [
+          "Villa Marie Claire hospice",
+          "http://www.villamarieclaire.org"
+        ]
+      ]
+    },
+    {
+      "id": "capital",
+      "name": "Capital Health",
+      "region": "Central Jersey",
+      "location": "Trenton & Hopewell, NJ",
+      "students": "30",
+      "photo": "fa34470d69024fd4936a831dd4eb8b7f.jpg",
+      "matrix": {
+        "FM": "Y",
+        "IM": "Y",
+        "Surg": "Y",
+        "OB/GYN": "Y",
+        "Peds": "Y",
+        "Psych": "P",
+        "Geri": "P",
+        "CSL": "Y",
+        "OMM/Rehab": "R"
+      },
+      "highlights": [
+        "Level II trauma center",
+        "Urban + suburban campuses",
+        "Many elective options"
+      ],
+      "general": [
+        "Two very different campuses — inner-city Capital Health Regional Medical Center (Trenton) and suburban Capital Health Medical Center – Hopewell — so students get a very diverse patient care experience.",
+        "Level II regional trauma center, regional perinatal center (Level III NICU) and emergency mental health screening center. Programs include the Capital Institute for Neurosciences (Comprehensive Stroke Center), Center for Comprehensive Breast Care, Center for Digestive Health, Joint Replacement Center of Excellence, Cancer Center, and the Heart & Vascular Institute with the region's first accredited Chest Pain Center."
+      ],
+      "rotations": "FM, IM, OB/GYN, Peds, Psych*, Gen Surg, CSL, Geri (2 weeks only), elective",
+      "rotation_notes": [
+        "Some students on Psych will go to Trenton Psychiatric Hospital (12 min from Capital Health)"
+      ],
+      "electives": [
+        "Cardiology",
+        "Emergency Medicine",
+        "ICU",
+        "Plastic Surgery",
+        "Radiology",
+        "Endocrinology",
+        "Physical Medicine & Rehabilitation",
+        "Orthopaedic Surgery"
+      ],
+      "return_to_rowan": "OMM/Rehab and Geri (2 weeks)",
+      "residencies": [
+        "Emergency Medicine",
+        "Family Medicine",
+        "Internal Medicine",
+        "Psychiatry",
+        "OB/GYN",
+        "Transitional Year"
+      ],
+      "fellowships": [],
+      "quotes": [
+        [
+          "It’s a level 2 trauma and great for OB and Psych because more experience with attendings since the both programs are new.",
+          "Class of 2028"
+        ],
+        [
+          "Variety. You have opportunities to work within many specialties and see a variety of patient populations and pathologies.",
+          "Class of 2028"
+        ],
+        [
+          "Get the TigerConnect app and communicate with residents and/or attendings via “TigerText” for urgent messages.",
+          "Class of 2028"
+        ]
+      ],
+      "links": [
+        [
+          "Capital Health",
+          "https://www.capitalhealth.org/"
+        ],
+        [
+          "Graduate medical education",
+          "https://www.capitalhealth.org/professionals/graduate-medical-education"
+        ],
+        [
+          "GME video",
+          "https://www.youtube.com/watch?v=ISZgiQ-7--U"
+        ]
+      ]
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean University Medical Center",
+      "region": "Central Jersey",
+      "location": "Brick, NJ (Hackensack Meridian Health)",
+      "students": "12",
+      "photo": "b140bec685644a0cb93d5a1379880fec.jpg",
+      "matrix": {
+        "FM": "Y",
+        "IM": "Y",
+        "Surg": "Y",
+        "OB/GYN": "Y",
+        "Peds": "Y",
+        "Psych": "Y",
+        "Geri": "Y",
+        "CSL": "P",
+        "OMM/Rehab": "R"
+      },
+      "highlights": [
+        "All 7 core clerkships on site",
+        "357 beds, “University” designation 2021",
+        "Good if interested in its residencies"
+      ],
+      "general": [
+        "A 357-bed hospital in Brick, NJ, part of Hackensack Meridian Health. Recognized by U.S. News & World Report 2021-22 for clinical excellence in stroke, kidney failure, colon cancer surgery, COPD, heart care, knee replacement and maternity care.",
+        "Combines the expertise of a major medical center with the convenience of a community hospital; received “University” designation in 2021 for its exceptional teaching programs."
+      ],
+      "rotations": "FM, Geri, IM, Gen Surg, Psych, Peds, OB/GYN",
+      "rotation_notes": [],
+      "electives": [
+        "Cardiology",
+        "Emergency Medicine",
+        "Endocrinology"
+      ],
+      "return_to_rowan": "OMM/Rehab, CSL (sometimes)",
+      "residencies": [
+        "Family Medicine",
+        "Internal Medicine",
+        "Psychiatry",
+        "Transitional Year"
+      ],
+      "fellowships": [
+        "Sleep Medicine",
+        "Forensic Psychiatry"
+      ],
+      "quotes": [
+        [
+          "The attending physicians, residents, staff, etc., are all very kind and understand that we are there to learn. This allowed me to get out of my comfort zone and apply my skills to the best of my abilities. Rotating in the community that I intend on practicing in is absolutely amazing. I have had a strong mix of preceptors that have allowed me to learn so much. I love being a part of the Hackensack system.",
+          "Class of 2028"
+        ],
+        [
+          "For some rotations, if you really want to shine, you have to seek out opportunities.",
+          "Class of 2028"
+        ],
+        [
+          "Be kind to everyone and do not be afraid to make mistakes. They understand that we are here to learn… I would advise that if you are interested in any of the established residencies, Ocean is an excellent site to rotate at.",
+          "Class of 2028"
+        ]
+      ],
+      "links": [
+        [
+          "Ocean University Medical Center",
+          "https://www.hackensackmeridianhealth.org/en/Locations/Ocean-University-Medical-Center"
+        ],
+        [
+          "About OUMC",
+          "https://www.hackensackmeridianhealth.org/en/locations/ocean-university-medical-center/about-us"
+        ],
+        [
+          "Residency programs",
+          "https://www.hackensackmeridianhealth.org/en/Healthcare-Professionals/OUMC"
+        ]
+      ]
+    },
+    {
+      "id": "southernocean",
+      "name": "Southern Ocean Medical Center",
+      "region": "Central Jersey",
+      "location": "Manahawkin, NJ (Hackensack Meridian Health)",
+      "students": "6",
+      "photo": "3aabf50080464784900661e3129d4f6b.jpg",
+      "matrix": {
+        "FM": "Y",
+        "IM": "Y",
+        "Surg": "Y",
+        "OB/GYN": "Y",
+        "Peds": "Y",
+        "Psych": "O",
+        "Geri": "R",
+        "CSL": "R",
+        "OMM/Rehab": "R"
+      },
+      "highlights": [
+        "No residents — very hands-on",
+        "Smallest site (6 students)",
+        "12 min from Long Beach Island; meal vouchers"
+      ],
+      "general": [
+        "Part of Hackensack Meridian Health, located in Manahawkin, NJ, just 12 minutes from Long Beach Island.",
+        "A 176-bed community hospital known for cardiovascular, orthopedic and bariatric care.",
+        "The hospital provides meal vouchers to all students."
+      ],
+      "rotations": "FM, IM, OB/GYN, Peds, Surg",
+      "rotation_notes": [
+        "Psych is done at Ocean University Medical Center"
+      ],
+      "electives": [
+        "Gastroenterology",
+        "Pediatrics"
+      ],
+      "return_to_rowan": "OMM/Rehab, Geri, CSL",
+      "residencies": [],
+      "fellowships": [],
+      "no_residency_note": "No residency programs on site — students work one-on-one with physicians.",
+      "quotes": [
+        [
+          "I appreciate how friendly everyone is, not just the doctors, but the staff as well! Since there are no residents, you get to be super hands-on with patients and work one-on-one with the physicians.",
+          "Class of 2028"
+        ],
+        [
+          "I learned so much from both the doctors and the patient population, and I really appreciated the hands-on experience I gained throughout these rotations!",
+          "Class of 2028"
+        ],
+        [
+          "Go in with an open mind! Take each rotation as a new learning experience, even if you're not interested in the field. Be prepared to take on opportunities that residents typically do, even as a third-year student!",
+          "Class of 2028"
+        ],
+        [
+          "Ask questions, reach out to us (the upperclassmen) we will always answer any worries or questions you might have :)",
+          "Class of 2028"
+        ]
+      ],
+      "links": [
+        [
+          "Southern Ocean Medical Center",
+          "https://www.hackensackmeridianhealth.org/en/Locations/Southern-Ocean-Medical-Center"
+        ]
+      ]
+    },
+    {
+      "id": "atlanticare",
+      "name": "AtlantiCare Regional Medical Center",
+      "region": "South Jersey",
+      "location": "Atlantic City, Hammonton & Pomona, NJ",
+      "students": "12",
+      "photo": "28303bd6d00b4b64b7b2f61c4308fa60.jpg",
+      "matrix": {
+        "FM": "Y",
+        "IM": "Y",
+        "Surg": "Y",
+        "OB/GYN": "Y",
+        "Peds": "Y",
+        "Psych": "Y",
+        "Geri": "R",
+        "CSL": "R",
+        "OMM/Rehab": "R"
+      },
+      "highlights": [
+        "Many 3rd-year elective options",
+        "Excellent student evaluations year after year",
+        "Expect driving back to Rowan"
+      ],
+      "general": [
+        "A community-based teaching hospital committed to the highest-quality graduate medical education. A regional campus for Drexel's medical school and a major affiliate of Rowan-Virtua SOM.",
+        "The main campus is in Atlantic City, but students can rotate at other AtlantiCare sites. A long-time training affiliate with excellent student evaluations year after year, many specialty physicians to learn from, and multiple volunteer opportunities."
+      ],
+      "rotations": "FM, IM, OB/GYN, Peds, Psych, Surg, elective",
+      "rotation_notes": [],
+      "electives": [
+        "Hematology/Oncology",
+        "Neurology",
+        "Anesthesiology",
+        "Palliative Care",
+        "Cardiothoracic Surgery",
+        "Emergency Medicine",
+        "Vascular Surgery",
+        "OB/GYN",
+        "Trauma Surgery",
+        "Infectious Disease",
+        "Endocrinology"
+      ],
+      "return_to_rowan": "OMM/Rehab, CSL, Geri",
+      "residencies": [
+        "Family Medicine",
+        "Internal Medicine",
+        "Psychiatry"
+      ],
+      "fellowships": [
+        "Cardiology"
+      ],
+      "quotes": [
+        [
+          "There are many elective options for 3rd years which is hard to come by.",
+          "Class of 2028"
+        ],
+        [
+          "You will need to come back to Rowan for both geriatrics and OMM, so expect a decent amount of driving through the year.",
+          "Class of 2028"
+        ]
+      ],
+      "links": [
+        [
+          "AtlantiCare",
+          "https://www.atlanticare.org/"
+        ],
+        [
+          "Undergraduate medical education",
+          "https://www.atlanticare.org/for-healthcare-professionals/medical-education/undergraduate-medical-education"
+        ],
+        [
+          "Graduate medical education",
+          "https://www.atlanticare.org/for-healthcare-professionals/careers/medical-education/"
+        ]
+      ]
+    },
+    {
+      "id": "inspira",
+      "name": "Inspira Health",
+      "region": "South Jersey",
+      "location": "Vineland & Mullica Hill, NJ",
+      "students": "26",
+      "photo": "7eb25bb0f852443d97ccc7da443e581c.jpg",
+      "matrix": {
+        "FM": "R",
+        "IM": "Y",
+        "Surg": "Y",
+        "OB/GYN": "Y",
+        "Peds": "Y",
+        "Psych": "P",
+        "Geri": "R",
+        "CSL": "R",
+        "OMM/Rehab": "R"
+      },
+      "highlights": [
+        "Work closely with residents",
+        "18 accredited GME programs",
+        "Live in Glassboro to split the drive"
+      ],
+      "general": [
+        "A charitable nonprofit system tracing its roots to 1899: four hospitals, two comprehensive cancer centers, nine multi-specialty health centers and locations throughout South Jersey, plus urgent care, ambulatory surgery, therapy, behavioral health and outpatient imaging.",
+        "Inspira Medical Center Vineland: a 441,000 sq ft integrated campus with 262 beds, the Scarpa Regional Cancer Pavilion and the Sager Neonatal ICU.",
+        "Inspira Medical Center Mullica Hill: private patient rooms, state-of-the-art surgical suites, maternity care, pediatric- and senior-specific emergency departments, advanced labs and a cancer center.",
+        "1,400+ physicians and APPs; trains 310+ residents and fellows in 18 nationally accredited programs."
+      ],
+      "rotations": "IM, OB/GYN, Gen Surg, Psych*, Peds, elective",
+      "rotation_notes": [
+        "Some students on Psych will go to Ancora Psychiatric Hospital",
+        "Electives are available to 3rd years, but students must find preceptors who accept their dates, then email the student coordinator with the confirmation"
+      ],
+      "electives": [
+        "Cardiology",
+        "Palliative Care",
+        "PM&R",
+        "Radiology",
+        "IM"
+      ],
+      "return_to_rowan": "OMM/Rehab, Family Medicine, Geri and CSL",
+      "residencies": [
+        "Vineland: Emergency Medicine",
+        "Vineland: Family Medicine",
+        "Vineland: Foot & Ankle",
+        "Vineland: General Surgery",
+        "Vineland: Internal Medicine",
+        "Vineland: OB/GYN",
+        "Vineland: Orthopedic Surgery",
+        "Vineland: Psychiatry",
+        "Vineland: Transitional Year",
+        "Mullica Hill: Emergency Medicine",
+        "Mullica Hill: Family Medicine",
+        "Mullica Hill: Internal Medicine",
+        "Mullica Hill: Neurology",
+        "Mullica Hill: PM&R",
+        "Mullica Hill: Transitional Year"
+      ],
+      "fellowships": [
+        "Cardiovascular Disease",
+        "Critical Care",
+        "Obesity Medicine",
+        "Sports Medicine"
+      ],
+      "quotes": [
+        [
+          "Getting to work with residents to develop the skills needed to become a strong resident in the future.",
+          "Class of 2028"
+        ],
+        [
+          "The small group of residents and attendings that are happy to teach.",
+          "Class of 2028"
+        ],
+        [
+          "Don’t be afraid to ask to see cases. Just be positive, be you, and willing to learn.",
+          "Class of 2028"
+        ],
+        [
+          "Glassboro is a good in-between location to live in for going back and forth between Vineland and Rowan sites.",
+          ""
+        ]
+      ],
+      "links": [
+        [
+          "Inspira Health",
+          "https://www.inspirahealthnetwork.org/"
+        ],
+        [
+          "GME at Inspira",
+          "https://www.inspirahealthnetwork.org/services-treatments/graduate-medical-education"
+        ]
+      ]
+    },
+    {
+      "id": "rowanvirtua",
+      "name": "Rowan-Virtua SOM Hub",
+      "region": "South Jersey",
+      "location": "Virtua Health (primary) + many South Jersey partners",
+      "students": "100",
+      "photo": "81cd6280f9db4b6883d5677150a0f6d3.jpg",
+      "matrix": {
+        "FM": "V",
+        "IM": "V",
+        "Surg": "V",
+        "OB/GYN": "V",
+        "Peds": "V",
+        "Psych": "V",
+        "Geri": "V",
+        "CSL": "V",
+        "OMM/Rehab": "Y"
+      },
+      "highlights": [
+        "Largest site (100 students)",
+        "69 of 100 tracks entirely in South Jersey",
+        "Location depends on your track — expect some travel"
+      ],
+      "general": [
+        "A large conglomerate site made up of many hospital partners, with Virtua Health as the primary site. Students may also rotate through Rowan Medicine outpatient offices, Ancora Psychiatric Hospital, Ocean Medical Center (Brick), Holy Name (Teaneck), the Jefferson NJ hospitals (Stratford / Washington Township / Cherry Hill), Southern Jersey Family Medical Center, and three Trinity Mid Atlantic hospitals.",
+        "The VAST MAJORITY of tracks (69 of 100) are based entirely in South Jersey, but if assigned here you may have some travel to complete your clerkships. Check the draft track schedule closely.",
+        "These sites provide an amazing variety of patients, pathology and clinical experiences. At some you'll be one-on-one with attendings; at others you'll work with residents from Virtua, Jefferson, Trinity and Hackensack Meridian programs."
+      ],
+      "rotations": "All core clerkships — exact locations are set by your individual track schedule",
+      "rotation_notes": [
+        "Electives of varied types are available at all the hospital systems; your coordinator works with you once assigned (“there are just too many to name”)",
+        "Virtua only offers a 4-week Cardiology elective for 3rd years; all other Virtua electives are for 4th years"
+      ],
+      "electives": [
+        "Virtua: Cardiology (4 wks) — others vary by hospital system"
+      ],
+      "return_to_rowan": "N/A — this is the home hub",
+      "residencies": [
+        "Virtua: Anesthesiology",
+        "Virtua: Family Medicine",
+        "Virtua: Psychiatry",
+        "Virtua: OB/GYN",
+        "Virtua: Internal Medicine",
+        "Virtua: General Surgery",
+        "Virtua: Transitional Year",
+        "Virtua: ONMM (Plus 1 Year)",
+        "Jefferson NJ: Emergency Medicine",
+        "Jefferson NJ: Family Medicine",
+        "Jefferson NJ: OB/GYN",
+        "Jefferson NJ: Orthopaedic Surgery",
+        "Jefferson NJ: Urology",
+        "Jefferson NJ: Internal Medicine"
+      ],
+      "fellowships": [
+        "Virtua: Geriatric Medicine",
+        "Virtua: Geriatric Psychiatry",
+        "Virtua: Cardiology",
+        "Jefferson NJ: Critical Care Medicine",
+        "Jefferson NJ: Endocrinology, Diabetes & Metabolism",
+        "Jefferson NJ: Gastroenterology",
+        "Jefferson NJ: Infectious Disease",
+        "Jefferson NJ: Cardiology",
+        "Jefferson NJ: Nephrology",
+        "Jefferson NJ: Pulmonary Disease & Critical Care"
+      ],
+      "quotes": [],
+      "links": [
+        [
+          "Virtua clerkship slide deck",
+          "https://drive.google.com/file/d/1GuINsG5qZhmO7LjbPux1GM9sXGVAcJep/view?usp=sharing"
+        ],
+        [
+          "Virtua UME website",
+          "https://www.virtua.org/Professional-Education/Medical-Education/Undergraduate-Medical-Education"
+        ],
+        [
+          "Virtua residency programs",
+          "https://www.virtua.org/Professional-Education/Medical-Education/Virtua-Residency-Programs"
+        ],
+        [
+          "Jefferson NJ residency programs",
+          "https://www.jeffersonhealth.org/about-us/academic-programs/graduate-medical-education/residency-programs#nj"
+        ],
+        [
+          "DRAFT track schedule",
+          "https://drive.google.com/file/d/1pCsRCh2YfUi_WdLjX-AcAN9NAIdEriwY/view?usp=sharing"
+        ]
+      ]
+    },
+    {
+      "id": "delaware",
+      "name": "Delaware Hub — Wilmington VA & ChristianaCare",
+      "short": "Delaware Hub (VA / Christiana)",
+      "region": "Delaware",
+      "location": "Wilmington & Newark, DE",
+      "students": "10",
+      "photo": "1b4a5d4686a0459c9b03013e2862c936.jpg",
+      "matrix": {
+        "FM": "P",
+        "IM": "Y",
+        "Surg": "Y",
+        "OB/GYN": "Y",
+        "Peds": "R",
+        "Psych": "Y",
+        "Geri": "P",
+        "CSL": "R",
+        "OMM/Rehab": "R"
+      },
+      "highlights": [
+        "Requires a Social Security Number (VA)",
+        "Only Level I trauma center in DE",
+        "Great VA hours (8–4); decent commute"
+      ],
+      "warning": "Only students who have a Social Security Number can rotate at the VA hospital. International students without an SSN should rank this site LAST.",
+      "general": [
+        "Students split clinical rotations between ChristianaCare and the Wilmington VA Medical Center. General Surgery, Psychiatry, OB/GYN and 4 of the 8 weeks of IM are at Christiana. Family Medicine, 3 of 4 weeks of Geriatrics and the other half of IM are at the VA.",
+        "ChristianaCare: three hospitals with 1,200+ beds (Wilmington DE, Newark DE, Elkton MD). The only Level I trauma center and only high-risk delivering hospital in Delaware with Level III NICU.",
+        "Wilmington VA: 200+ medical residents train there each year; affiliated with Jefferson, Rowan-Virtua SOM, University of Maryland and the Pennsylvania College of Optometry.",
+        "Wilmington is a major city close to Philadelphia with its own culture, restaurants and arts; many young people live in the Trolley Square area."
+      ],
+      "rotations": "VA: FM*, IM*, Geri (3 wks) • Christiana: OB/GYN, Gen Surg, Psych, IM*",
+      "rotation_notes": [
+        "IM is one month at the VA and one month at Christiana (8 weeks total)",
+        "Some students do one month of FM at St. Francis and one month at the VA"
+      ],
+      "electives": [
+        "Not listed for 3rd year (a student notes 4th-year electives at the VA are easy to get, e.g., Radiology, ED)"
+      ],
+      "return_to_rowan": "OMM/Rehab, CSL, Peds, Geri (1 week); FM for some students (RowanSOM or St. Francis, Wilmington)",
+      "residencies": [
+        "Anesthesiology",
+        "Diagnostic Radiology",
+        "Emergency Medicine",
+        "EM / Family Medicine",
+        "EM / Internal Medicine",
+        "Family Medicine",
+        "General Surgery",
+        "Internal Medicine",
+        "Interventional Radiology",
+        "Medicine-Pediatrics",
+        "OB/GYN",
+        "Psychiatry",
+        "Transitional Year"
+      ],
+      "fellowships": [
+        "ChristianaCare: “too many to even list” — see their website"
+      ],
+      "quotes": [
+        [
+          "I really enjoyed all of my rotations at this hub. I felt well prepared for Step/Level 2 and 4th year auditions. The VA allows you to develop independence in your education (as long as you take the initiative) and gives you access to a unique patient population while Christiana exposes you to a large health system with a high volume of sick patients.",
+          ""
+        ],
+        [
+          "Keep in mind that this hubsite requires a decent commute, whether you live in NJ, DE, or PA. I live in Media, PA which is about 30-35 minutes to the VA/Christiana and 35-40 mins back to Jeff. Attendings at both sites are AWESOME, food at Christiana is great… The hours at the VA are REALLY nice (never longer than 8-4, often shorter). It's also easy to get 4th year electives at the VA. Overall, highly recommend.",
+          ""
+        ]
+      ],
+      "links": [
+        [
+          "Christiana site info (slides)",
+          "https://docs.google.com/presentation/d/1CH8FOSGssPsNqS_Kc0uOe_J5cI4N-M-U/edit?usp=sharing"
+        ],
+        [
+          "Christiana residencies",
+          "https://residency.christianacare.org/"
+        ],
+        [
+          "Wilmington VA",
+          "https://www.va.gov/wilmington-health-care/health-services/"
+        ]
+      ]
+    },
+    {
+      "id": "trinitynorth",
+      "name": "Trinity Mid Atlantic — North",
+      "region": "Pennsylvania",
+      "location": "St. Mary Medical Center (Langhorne, PA) & Nazareth Hospital (Northeast Philadelphia)",
+      "students": "—",
+      "photo": "97424db737a04a52832045403f925d0b.jpg",
+      "matrix": {
+        "FM": "Y",
+        "IM": "Y",
+        "Surg": "Y",
+        "OB/GYN": "O",
+        "Peds": "R",
+        "Psych": "O",
+        "Geri": "O",
+        "CSL": "R",
+        "OMM/Rehab": "R"
+      },
+      "highlights": [
+        "Two PA hospitals",
+        "Osteopathic-recognized residencies",
+        "Drexel & PCOM students also on site"
+      ],
+      "general": [
+        "St. Mary Medical Center, Langhorne PA: 373-bed hospital in Bucks County, opened 1973. Residencies in FM, General Surgery and IM; FM and IM have Osteopathic Recognition.",
+        "Nazareth Hospital, Northeast Philadelphia: 160-bed hospital off Roosevelt Blvd, opened 1940. Residencies in IM, EM and Ophthalmology, plus a Cardiology Fellowship and Transitional Year; IM and TY have Osteopathic Recognition.",
+        "Other medical schools on site: Drexel and PCOM."
+      ],
+      "rotations": "Nazareth: Gen Surg, IM, Electives • St. Mary: FM, IM, Gen Surg, Electives",
+      "rotation_notes": [
+        "Geri: students go to PCOM",
+        "Psych: students go to Trenton Psychiatric Hospital",
+        "OB/GYN: students go to either St. Francis or Virtua"
+      ],
+      "electives": [
+        "Infectious Disease (Nazareth)",
+        "Ophthalmology (Nazareth)"
+      ],
+      "return_to_rowan": "OMM/Rehab, Peds, CSL",
+      "residencies": [
+        "St. Mary: Family Medicine",
+        "St. Mary: Internal Medicine",
+        "St. Mary: General Surgery",
+        "Nazareth: Internal Medicine",
+        "Nazareth: Emergency Medicine",
+        "Nazareth: Ophthalmology",
+        "Nazareth: Transitional Year"
+      ],
+      "fellowships": [
+        "Nazareth: Cardiology"
+      ],
+      "quotes": [],
+      "links": [
+        [
+          "St. Mary Medical Center",
+          "https://www.trinityhealthma.org/location/st-mary-medical-center"
+        ],
+        [
+          "Nazareth Hospital",
+          "https://www.trinityhealthma.org/location/nazareth-hospital"
+        ],
+        [
+          "St. Mary GME",
+          "https://www.trinityhealthma.org/healthcare-professionals/gme/st-mary"
+        ],
+        [
+          "Nazareth GME",
+          "https://www.trinityhealthma.org/healthcare-professionals/gme/nazareth"
+        ]
+      ]
+    },
+    {
+      "id": "trinitysouth",
+      "name": "Trinity Mid Atlantic — South",
+      "region": "Delaware",
+      "location": "Saint Francis Hospital, Wilmington, DE",
+      "students": "4",
+      "photo": "e94ae43dd5f042d0a6dfdab17ff367c5.jpg",
+      "matrix": {
+        "FM": "P",
+        "IM": "P",
+        "Surg": "Y",
+        "OB/GYN": "Y",
+        "Peds": "R",
+        "Psych": "O",
+        "Geri": "R",
+        "CSL": "R",
+        "OMM/Rehab": "R"
+      },
+      "highlights": [
+        "Very small (4 students)",
+        "100-year community hospital",
+        "Mercy Fitzgerald rotations possibly coming"
+      ],
+      "general": [
+        "For 100 years Saint Francis Hospital has served Wilmington and Northern New Castle County. Founded by the Sisters of Saint Francis of Philadelphia in 1924; a member of Trinity Health offering emergency care, cardiology, cancer care, family medicine and women's health, plus LIFE (all-inclusive senior care) and Home Care programs.",
+        "Rowan is actively working with St. Francis's sister hospital, Mercy Fitzgerald Hospital in Darby, PA, for additional elective and core clerkship rotations. “Fitz” has been a teaching hospital for 90+ years and is a pillar of osteopathic education. No official rotations there yet, but the hope is to have them for the new clerkship year."
+      ],
+      "rotations": "FM*, IM*, OB/GYN, Psych*, Surgery, Elective",
+      "rotation_notes": [
+        "Psych: students go to Ancora Psychiatric Hospital",
+        "Some students on IM and some on FM will go to St. Mary's",
+        "Some students on Peds will go to Inspira"
+      ],
+      "electives": [
+        "Not listed"
+      ],
+      "return_to_rowan": "OMM/Rehab, Peds, Geri & CSL",
+      "residencies": [
+        "St. Francis: Family Medicine",
+        "Mercy Catholic (Fitzgerald): Diagnostic Radiology",
+        "Mercy Catholic (Fitzgerald): General Surgery",
+        "Mercy Catholic (Fitzgerald): Internal Medicine"
+      ],
+      "fellowships": [],
+      "residency_note": "Mercy Catholic Medical Center is also a teaching site for Jefferson EM, Main Line Health Urology and PCOM Orthopedics residencies.",
+      "quotes": [],
+      "links": [
+        [
+          "Saint Francis Hospital",
+          "https://www.trinityhealthma.org/location/saint-francis-hospital"
+        ],
+        [
+          "St. Francis GME",
+          "https://www.trinityhealthma.org/healthcare-professionals/gme/saint-francis"
+        ]
+      ]
+    },
+    {
+      "id": "tidal",
+      "name": "TidalHealth",
+      "region": "Maryland",
+      "location": "Salisbury, MD (Peninsula Regional) + Nanticoke & area offices",
+      "students": "10",
+      "photo": "0ddb2d5e02aa469d8af19e19a90a52bd.jpg",
+      "matrix": {
+        "FM": "Y",
+        "IM": "Y",
+        "Surg": "Y",
+        "OB/GYN": "Y",
+        "Peds": "Y",
+        "Psych": "Y",
+        "Geri": "Y",
+        "CSL": "Y",
+        "OMM/Rehab": "R"
+      },
+      "highlights": [
+        "Everything but OMM/Rehab on site",
+        "Rural medicine, very hands-on",
+        "Huge list of new residencies/fellowships"
+      ],
+      "general": [
+        "Primarily in Salisbury, MD — 30 min from Ocean City and 2 miles from Salisbury University. Main rotation site is TidalHealth Peninsula Regional; students may also be placed at TidalHealth Nanticoke or ambulatory offices in Salisbury, Crisfield and Berlin, MD or Laurel, Seaford and Millsboro, DE.",
+        "Tidal has opened NUMEROUS residencies and fellowships in the last few years, has a strong commitment to education, and hosts osteopathic students from both PCOM and Rowan-Virtua.",
+        "Full range of services: neurosurgery, cardiothoracic surgery, joint replacement, emergency/trauma, comprehensive cancer care, wound care, clinical trials and research.",
+        "COMATs are proctored on site. CSL is done on Smith Island (smithisland.org)."
+      ],
+      "rotations": "FM, IM, Gen Surg, Psych, Geri, OB/GYN, Peds, CSL & Elective",
+      "rotation_notes": [],
+      "electives": [
+        "Pediatric Hematology/Oncology",
+        "Pulmonology",
+        "Orthopaedic Surgery",
+        "Endocrinology",
+        "Anesthesiology",
+        "Gastroenterology",
+        "Infectious Disease",
+        "Neurosurgery"
+      ],
+      "return_to_rowan": "OMM/Rehab only",
+      "residencies": [
+        "Anesthesiology",
+        "General Surgery",
+        "Internal Medicine",
+        "Family Medicine",
+        "Neurology",
+        "OB/GYN",
+        "Psychiatry",
+        "Transitional Year"
+      ],
+      "fellowships": [
+        "Critical Care",
+        "Gastroenterology",
+        "Infectious Disease",
+        "Cardiovascular Disease",
+        "Endocrinology, Diabetes & Metabolism",
+        "Hematology & Medical Oncology",
+        "Hospice & Palliative Medicine",
+        "Nephrology",
+        "Pulmonary Disease & Critical Care",
+        "Rheumatology",
+        "Geriatric Medicine",
+        "Sleep Medicine",
+        "Healthcare Admin, Leadership & Management"
+      ],
+      "quotes": [
+        [
+          "I love this site so much, and it was my 14th pick of 15. It'd be number ONE if I had to choose again. I wish I knew how many electives there were because I think I would have gone about selecting mine differently. Be genuine, come ready to learn, make connections, cherish the relationships you build… If you have no problem moving from New Jersey this is a really great site. Because of the rural medicine you are able to get a lot of hands-on experience.",
+          "Class of 2028"
+        ],
+        [
+          "The attendings and residents are wonderful. The biggest highlights are definitely the preceptors. The undergrad medical education staff are so supportive and want to help you as much as they can. The location being in a rural area gives you a good feel of that type of medicine that we do not see in Southern NJ.",
+          "Class of 2028"
+        ]
+      ],
+      "links": [
+        [
+          "TidalHealth",
+          "https://www.tidalhealth.org/"
+        ],
+        [
+          "Graduate medical education",
+          "https://www.tidalhealth.org/education/graduate-medical-education"
+        ],
+        [
+          "TidalHealth Medical Education video",
+          "https://vimeo.com/1247676268"
+        ]
+      ]
+    }
+  ]
+}
