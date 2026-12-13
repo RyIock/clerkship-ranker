@@ -194,7 +194,10 @@ let S = fresh();
 let N = {};
 let db = null, base = null;
 
-function fresh(){ return {sorted:[SITES[0].id], queue:SITES.slice(1).map(s=>s.id), cur:null, lo:0, hi:0, n:0, hist:[]}; }
+/* A new ranking feeds sites in a random order, so each person (and each
+   "Start over") sees a different first matchup. The final order is the same. */
+function shuffled(a){ a = a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function fresh(){ const ids = shuffled(SITES.map(s=>s.id)); return {sorted:[ids[0]], queue:ids.slice(1), cur:null, lo:0, hi:0, n:0, hist:[]}; }
 function advance(){
   if(S.cur==null && S.queue.length){ S.cur=S.queue.shift(); S.lo=0; S.hi=S.sorted.length; }
 }
