@@ -375,7 +375,8 @@ function renderCompare(){
   renderCompare.fade = setTimeout(()=>box.querySelectorAll(".newtag").forEach(t=>t.classList.add("gone")), 15000);
   requestAnimationFrame(()=>{
     const d = $("duel"); if(!d) return;
-    if(newIdx>=0 && matchMedia("(max-width:820px)").matches){ toTop(box); goCard(newIdx); }
+    if(newIdx>=0) toTop(box);   // after a pick, bring the comparison back into view (desktop and mobile)
+    if(newIdx>=0 && matchMedia("(max-width:820px)").matches) goCard(newIdx);
     else d.scrollLeft = 0;
   });
   box.innerHTML = `<p class="q">Where would you rather spend third year?</p>
