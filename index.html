@@ -92,7 +92,10 @@ textarea:focus{border-color:var(--ink)}
   .mtop{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--grey)}
   #mundo{min-height:36px;padding:0 4px 0 12px;border:0;background:none;color:var(--ink);font-weight:700;font-size:14px;text-decoration:underline}
   #mundo:disabled{opacity:.35;text-decoration:none}
-  .mpick{min-height:56px;border:0;background:var(--ink);color:var(--bg);font-weight:800;font-stretch:112%;font-size:16px;line-height:1.15;padding:4px 10px;display:grid;overflow:hidden}
+  .mpick{min-height:60px;border:0;background:var(--ink);color:var(--bg);font-weight:800;font-stretch:112%;font-size:16px;line-height:1.15;padding:4px 10px;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:8px;overflow:hidden}
+  #mcb{grid-template-columns:minmax(0,1fr) auto}
+  .mpick .ar{display:block;flex:none}
+  .mpick .tx{display:grid;min-width:0}
   .mpick:active{background:var(--red);color:#fff}
   .mpick small{font-weight:500;font-stretch:100%;font-size:12px;opacity:.75}
   .mpick span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -239,7 +242,7 @@ table.tt{border-collapse:separate;border-spacing:0;font-size:12.5px;line-height:
   </section>
 </main>
 
-<div id="mbar" hidden><div class="mtop"><span id="mleft"></span><button type="button" id="mundo">↶ Undo</button></div><button type="button" class="mpick" id="mca" data-pick="a"><small>← Choose</small><span id="mna"></span></button><button type="button" class="mpick" id="mcb" data-pick="b"><small>Choose →</small><span id="mnb"></span></button></div>
+<div id="mbar" hidden><div class="mtop"><span id="mleft"></span><button type="button" id="mundo">↶ Undo</button></div><button type="button" class="mpick" id="mca" data-pick="a"><svg class="ar" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="square"/></svg><span class="tx"><small>Choose</small><span id="mna"></span></span></button><button type="button" class="mpick" id="mcb" data-pick="b"><span class="tx"><small>Choose</small><span id="mnb"></span></span><svg class="ar" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="square"/></svg></button></div>
 
 <dialog id="trk" aria-labelledby="trk-title"><div class="trkhead"><div><h2 id="trk-title"></h2><p id="trk-sub"></p></div><button type="button" class="trkx" data-close aria-label="Close">×</button></div><div class="trkbody" id="trk-body"></div></dialog>
 
