@@ -81,7 +81,22 @@ details ul{margin:4px 0 8px;padding-left:18px}
 .notes .con label{color:var(--redink)}
 textarea{width:100%;min-height:96px;font-size:16px;padding:8px 10px;border:1.5px solid var(--line);background:var(--soft);resize:vertical;line-height:1.4}
 textarea:focus{border-color:var(--ink)}
-.pick{margin-top:auto;padding:0 16px 16px}
+.pick{margin-top:auto;padding:12px 16px 16px;position:sticky;bottom:0;z-index:3;background:var(--bg);border-top:1px solid var(--line)}
+/* phones: one Choose bar fixed to the bottom of the screen instead of a button per card */
+#mbar{display:none}
+@media(max-width:820px){
+  .duel .pick{display:none}
+  #v-compare{padding-bottom:96px}
+  #mbar:not([hidden]){display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:20;
+    padding:10px max(12px,4vw) calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:2px solid var(--ink);box-shadow:0 -6px 18px rgba(0,0,0,.12)}
+  #mbar button{min-height:56px;border:0;font-weight:800;font-stretch:112%}
+  #mundo{width:56px;background:var(--soft);color:var(--ink);font-size:22px;border:2px solid var(--ink)!important}
+  #mundo:disabled{opacity:.35}
+  #mchoose{background:var(--ink);color:var(--bg);font-size:18px;line-height:1.15;padding:6px 12px;display:grid;justify-items:center;overflow:hidden}
+  #mchoose:active{background:var(--red);color:#fff}
+  #mchoose span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  #mchoose small{font-weight:500;font-stretch:100%;font-size:13px;opacity:.8}
+}
 .pick button{width:100%;min-height:52px;border:0;background:var(--ink);color:var(--bg);font-weight:800;font-stretch:112%;font-size:18px}
 .pick button:hover{background:var(--red);color:#fff}
 .tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
@@ -222,6 +237,8 @@ table.tt{border-collapse:separate;border-spacing:0;font-size:12.5px;line-height:
     <div class="grid" id="allbox"></div>
   </section>
 </main>
+
+<div id="mbar" hidden><button type="button" id="mundo" aria-label="Undo last pick">↶</button><button type="button" id="mchoose"><span id="mname">Choose</span><small id="mleft"></small></button></div>
 
 <dialog id="trk" aria-labelledby="trk-title"><div class="trkhead"><div><h2 id="trk-title"></h2><p id="trk-sub"></p></div><button type="button" class="trkx" data-close aria-label="Close">×</button></div><div class="trkbody" id="trk-body"></div></dialog>
 
@@ -458,6 +475,7 @@ function openTracks(id, filter="all"){
     <div class="tscroll"><table class="tt"><thead>${head}</thead><tbody>${bodyRows}</tbody></table></div>
     <p class="abbr">Striped columns: ${esc(TRACKS.breaks[0])} and ${esc(TRACKS.breaks[1])}. ${home.length?"A red underline marks a block away from this site's own hospitals. ":""}Surg/CSL follows the surgery block.${abbr?"<br>"+abbr:""}</p>`;
   const d = $("trk"); if(!d.open) d.showModal();
+  updMbar();
   $("trk-body").scrollTop = 0;
 }
 const TRACK_NOTE = "This is an example of what the final schedule will look like. It is likely very close, but minor changes may be made. Tracks are assigned in March.";
@@ -486,6 +504,7 @@ function renderCompare(){
   $("ptext").textContent = `${S.sorted.length} of ${SITES.length} sites placed`;
   $("pleft").textContent = S.cur!=null ? `about ${left()} picks left` : "done";
   $("undo").disabled = !S.hist.length;
+  queueMicrotask(updMbar);
   const box = $("duelbox");
   if(S.cur==null){
     box.innerHTML = `<div class="done"><div class="q">Your ranking is complete.</div>
@@ -499,6 +518,7 @@ function renderCompare(){
   if(box.dataset.pair === a.id+"|"+b.id) return; // keep focus in notes
   const prev = (box.dataset.pair||"").split("|");
   box.dataset.pair = a.id+"|"+b.id;
+  inView = 0;   // a new strip starts on the left card
   // after a pick, the card that changed is the new option (both change when the next site starts)
   const newIdx = justPicked ? (prev[0]===a.id ? 1 : 0) : -1;   // card to scroll to
   const newA = justPicked && prev[0]!==a.id, newB = justPicked && prev[1]!==b.id;  // every card that changed gets tagged
@@ -585,7 +605,27 @@ document.addEventListener("scroll", e => {
   const d = e.target; if(d.id!=="duel") return;
   const i = d.scrollLeft > (d.scrollWidth - d.clientWidth)/2 ? 1 : 0;
   document.querySelectorAll(".swap [data-go]").forEach(b => b.setAttribute("aria-current", String(+b.dataset.go===i)));
+  if(inView!==i){ inView = i; updMbar(); }
 }, true);
+
+/* mobile Choose bar: picks whichever card is in view */
+let inView = 0;
+const MOBILE = matchMedia("(max-width:820px)");
+function updMbar(){
+  const bar = $("mbar"), pair = ($("duelbox").dataset.pair||"").split("|");
+  const show = MOBILE.matches && view()==="compare" && S.cur!=null && pair.length===2 && !$("trk").open && !document.activeElement?.matches?.("textarea");
+  bar.hidden = !show; if(!show) return;
+  const s = byId[pair[inView]] || byId[pair[0]];
+  $("mname").textContent = "Choose " + s.short;
+  const n = left(); $("mleft").textContent = `about ${n} pick${n===1?"":"s"} left`;
+  $("mundo").disabled = !S.hist.length;
+}
+$("mchoose").addEventListener("click", () => pick(inView===0));
+$("mundo").addEventListener("click", () => undo());
+document.addEventListener("focusin", updMbar); document.addEventListener("focusout", () => setTimeout(updMbar));
+MOBILE.addEventListener("change", updMbar);
+$("trk").addEventListener("close", updMbar);
+addEventListener("hashchange", updMbar);
 
 document.addEventListener("click", e => {
   const cl = e.target.closest(".cl[data-c]"); if(cl){ toggleSel(cl); return; }
